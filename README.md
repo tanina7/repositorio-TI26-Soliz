@@ -1,0 +1,59 @@
+﻿# Predicción de demanda de transporte público
+
+Proyecto final de Machine Learning (LI22), escenario 10. Tanina Magdiel Soliz Quispe, Ingeniería en Sistemas Informáticos, Universidad del Valle (Univalle).
+
+La demanda de pasajeros varía entre rutas y horarios. El proyecto estudia esa variación para estimar la demanda, identificar rutas con patrones similares y evaluar alternativas de asignación de vehículos en una simulación.
+
+## Objetivos
+
+**Objetivo general.** Analizar la demanda de transporte público con registros históricos de Capital Metro y evaluar cómo los perfiles de demanda pueden orientar la asignación de vehículos.
+
+- Estimar pasajeros por ruta y horario a partir de registros históricos y variables temporales con un árbol de decisión para regresión (`DecisionTreeRegressor`).
+- Agrupar rutas con perfiles de demanda similares mediante clustering jerárquico (`AgglomerativeClustering` y SciPy) y representar sus similitudes con un dendrograma.
+- Comparar asignaciones de vehículos en un entorno simulado que considere demanda, capacidad y costos operativos mediante Multi-Armed Bandits, con Epsilon-Greedy como estrategia inicial.
+
+## Datos
+
+La muestra local contiene 61.668 registros de conteo automático de pasajeros, 47 columnas y 24 fechas de observación APC repartidas entre julio y diciembre de 2021. Incluye conteos de ascensos, descensos y carga, además de códigos de ruta, marcas temporales y mediciones operativas. La cobertura temporal es discontinua, el método de selección de las fechas de la muestra no está documentado y hay diferencias entre la fecha APC y la fecha de servicio. Los resultados tendrán que interpretarse dentro de esa cobertura. [Fuente de Capital Metro](https://data.texas.gov/dataset/APC-Raw-July-2021-December-2021/im6q-3pc9) · [Validación del CSV](docs/desarrollo/validacion_dataset.md) · [Condiciones de uso de CapMetro](https://www.capmetro.org/developertools).
+
+## Estructura
+
+| Ruta | Contenido |
+| --- | --- |
+| `data/raw/` | Muestra CSV original |
+| `data/processed/` | Tablas supervisadas, perfiles de rutas, datos Bandit y exclusiones |
+| `notebooks/` | Seis cuadernos de trabajo, del análisis exploratorio a la comparación |
+| `docs/referencias/` | Guía oficial del proyecto |
+| `docs/desarrollo/` | Validación inicial y registro de decisiones |
+| `outputs/figures/`, `outputs/metrics/` | Gráficos e indicadores del EDA y del preprocesamiento |
+| `outputs/models/` | Modelos de fases posteriores |
+| `tests/` | Pruebas de aceptación de las exportaciones |
+| `AGENTS.md`, `requirements.txt` | Reglas de trabajo y dependencias |
+
+## Ejecución local
+
+Instala Python 3.13, Git y las extensiones Python y Jupyter de VS Code. Desde la raíz del proyecto, ejecuta en PowerShell:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Si el entorno ya existe, usa su intérprete directamente. En VS Code, abre la carpeta del repositorio y luego `notebooks/01_EDA.ipynb`. En **Seleccionar kernel → Entornos de Python**, elige el intérprete `.venv\Scripts\python.exe`. También puedes abrir Jupyter en el navegador local:
+
+```powershell
+.\.venv\Scripts\python.exe -m notebook
+```
+
+En Linux o macOS, el intérprete equivalente es `.venv/bin/python`.
+
+## Estado
+
+Fase 3. Preprocesamiento completado. El cuaderno verifica el archivo original y prepara las tres familias de tablas, con un corte cronológico para el árbol y otro para la calibración y evaluación del Bandit. Usa **Ejecutar todo** en `notebooks/02_preprocessing.ipynb` con el kernel `.venv`, desde la raíz o la carpeta de cuadernos, para regenerar los resultados.
+
+[Cuaderno EDA](notebooks/01_EDA.ipynb) · [Informe EDA](docs/desarrollo/02_informe_eda.md) · [Indicadores JSON](outputs/metrics/eda_summary.json) · [Gráficos](outputs/figures/eda/)
+
+[Cuaderno de preprocesamiento](notebooks/02_preprocessing.ipynb) · [Informe](docs/desarrollo/03_informe_preprocessing.md) · [Diccionario](docs/desarrollo/diccionario_datos_procesados.md) · [Indicadores](outputs/metrics/preprocessing_summary.json)
+
+La Fase 4, dedicada al árbol de regresión, espera autorización.
+
