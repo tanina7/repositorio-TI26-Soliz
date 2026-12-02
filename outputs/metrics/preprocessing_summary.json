@@ -1,0 +1,832 @@
+{
+  "sha256_original": "d33b7eaf505424ace66fa9c5571cbbc9fbe51635abcc70f3641c8ed24ff7ef18",
+  "reconciliacion_eda": {
+    "registros": 61668,
+    "columnas": 47,
+    "ascensos": 67277,
+    "descensos": 66741,
+    "fechas_apc": 24,
+    "fechas_servicio": 41,
+    "horas_apc": [
+      7,
+      11,
+      17,
+      21
+    ],
+    "booking_faltante": 537,
+    "duplicados": 0,
+    "coordenadas_en_cero": 166,
+    "rutas_admisibles": 67,
+    "filas_ruta_invalida": 1758,
+    "ascensos_ruta_invalida": 3343,
+    "diferencias_ruta": 4503,
+    "max_non_rev_seconds": 495740475
+  },
+  "marcas_temporales_no_convertidas": {
+    "act_trip_start_time": 0,
+    "apc_date_time": 0,
+    "booking_start_date": 0,
+    "close_date_time": 0,
+    "insert_date_time": 0,
+    "open_date_time": 0,
+    "sched_time": 0,
+    "seg_arr_time": 0,
+    "seg_dep_time": 0,
+    "start_trip_time": 0,
+    "transit_date_time": 0
+  },
+  "clasificacion_original": {
+    "temporal": [
+      "act_trip_start_time",
+      "apc_date_time",
+      "booking_start_date",
+      "close_date_time",
+      "insert_date_time",
+      "open_date_time",
+      "sched_time",
+      "seg_arr_time",
+      "seg_dep_time",
+      "start_trip_time",
+      "transit_date_time"
+    ],
+    "cuantitativa": [
+      "dwell_time",
+      "max_load",
+      "non_rev_distance",
+      "non_rev_seconds",
+      "num_sat",
+      "offs",
+      "ons",
+      "raw_max_load",
+      "raw_off",
+      "raw_on",
+      "rev_distance",
+      "rev_seconds",
+      "veh_lat",
+      "veh_long"
+    ],
+    "calidad": [
+      "import_error",
+      "import_trip_error",
+      "position_source",
+      "quality_indicator"
+    ],
+    "categórica": [
+      "day_type_vs",
+      "direction_code_id",
+      "time_id",
+      "variation"
+    ],
+    "identificador": [
+      "block_id",
+      "booking_id",
+      "booking_num",
+      "bs_id",
+      "current_route_id",
+      "ext_trip_id",
+      "garage_id",
+      "headsign_route",
+      "operator_id",
+      "route_id",
+      "run_id",
+      "tp_id",
+      "vehicle_id"
+    ],
+    "ordinal": [
+      "actual_sequence"
+    ]
+  },
+  "desfase_apc_servicio": {
+    "0": 61495,
+    "1": 141,
+    "2": 11,
+    "3": 18,
+    "8": 3
+  },
+  "copias_exactas_filas_distintas": {
+    "raw_on": 0,
+    "raw_off": 0,
+    "raw_max_load": 0
+  },
+  "impacto_por_regla_no_aditivo": [
+    {
+      "regla": "booking_id faltante",
+      "filas": 537,
+      "ascensos": 1413
+    },
+    {
+      "regla": "código de ruta fuera de rango",
+      "filas": 1758,
+      "ascensos": 3343
+    },
+    {
+      "regla": "diferencia entre rutas fija y de viaje",
+      "filas": 4503,
+      "ascensos": 5027
+    },
+    {
+      "regla": "fecha de servicio fuera del día APC o víspera",
+      "filas": 32,
+      "ascensos": 42
+    },
+    {
+      "regla": "fecha APC ausente",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "duplicado completo posterior al primero",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "veh_lat inválida",
+      "filas": 166,
+      "ascensos": 197
+    },
+    {
+      "regla": "veh_long inválida",
+      "filas": 166,
+      "ascensos": 197
+    },
+    {
+      "regla": "non_rev_seconds inválida",
+      "filas": 2,
+      "ascensos": 4
+    },
+    {
+      "regla": "non_rev_seconds válida superior a una hora (revisión)",
+      "filas": 7,
+      "ascensos": 27
+    },
+    {
+      "regla": "rev_seconds inválida",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "rev_seconds válida superior a una hora (revisión)",
+      "filas": 27,
+      "ascensos": 165
+    },
+    {
+      "regla": "dwell_time inválida",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "dwell_time válida superior a una hora (revisión)",
+      "filas": 66,
+      "ascensos": 648
+    },
+    {
+      "regla": "rev_distance negativa",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "non_rev_distance negativa",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "ons negativa",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "offs negativa",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "max_load negativa",
+      "filas": 0,
+      "ascensos": 0
+    },
+    {
+      "regla": "ascensos no utilizables",
+      "filas": 0,
+      "ascensos": 0
+    }
+  ],
+  "balance_ascensos": {
+    "originales": 67277,
+    "admitidos": 63934,
+    "excluidos": 3343,
+    "agregados_supervisado": 63934,
+    "agregados_bandit": 63934
+  },
+  "etapas": [
+    {
+      "etapa": "lectura y control",
+      "filas": 61668,
+      "columnas": 47
+    },
+    {
+      "etapa": "conversión de tipos y rectificación de magnitudes",
+      "filas": 61668,
+      "columnas": 49
+    },
+    {
+      "etapa": "admitidos después de la unión de exclusiones",
+      "filas": 59910,
+      "columnas": 49
+    },
+    {
+      "etapa": "agregación ruta-fecha-bloque",
+      "filas": 1153,
+      "columnas": 11
+    }
+  ],
+  "discrepancias_ruta_conservadas": {
+    "filas": 3276,
+    "ascensos": 3076
+  },
+  "rutas_admitidas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    17,
+    18,
+    19,
+    20,
+    30,
+    50,
+    51,
+    103,
+    105,
+    111,
+    135,
+    142,
+    150,
+    152,
+    171,
+    201,
+    217,
+    228,
+    233,
+    237,
+    243,
+    271,
+    300,
+    310,
+    311,
+    315,
+    318,
+    322,
+    323,
+    324,
+    325,
+    333,
+    335,
+    337,
+    339,
+    345,
+    350,
+    383,
+    392,
+    465,
+    466,
+    490,
+    491,
+    550,
+    640,
+    641,
+    642,
+    656,
+    661,
+    663,
+    670,
+    671,
+    672,
+    801,
+    803,
+    935,
+    980,
+    982,
+    985
+  ],
+  "codigos_excluidos": [
+    {
+      "current_route_id": 0,
+      "registros": 1758,
+      "ascensos": 3343
+    }
+  ],
+  "particiones": {
+    "train": {
+      "fechas": [
+        "2021-07-02",
+        "2021-07-11",
+        "2021-07-26",
+        "2021-07-31",
+        "2021-08-03",
+        "2021-08-17",
+        "2021-08-21",
+        "2021-08-22",
+        "2021-09-05",
+        "2021-09-14",
+        "2021-09-16",
+        "2021-09-26",
+        "2021-10-02",
+        "2021-10-09",
+        "2021-10-14",
+        "2021-10-15",
+        "2021-11-08"
+      ],
+      "filas": 828,
+      "rutas": 67,
+      "horas": [
+        7,
+        11,
+        17,
+        21
+      ]
+    },
+    "validation": {
+      "fechas": [
+        "2021-11-18",
+        "2021-11-21",
+        "2021-11-28"
+      ],
+      "filas": 143,
+      "rutas": 63,
+      "horas": [
+        11,
+        17,
+        21
+      ]
+    },
+    "test": {
+      "fechas": [
+        "2021-12-05",
+        "2021-12-19",
+        "2021-12-22",
+        "2021-12-28"
+      ],
+      "filas": 182,
+      "rutas": 56,
+      "horas": [
+        7,
+        11,
+        17,
+        21
+      ]
+    }
+  },
+  "categorias_nuevas": {
+    "validation": {
+      "ruta": [],
+      "hora": [],
+      "dia_semana": [],
+      "mes": [],
+      "fin_semana": []
+    },
+    "test": {
+      "ruta": [],
+      "hora": [],
+      "dia_semana": [
+        2
+      ],
+      "mes": [
+        12
+      ],
+      "fin_semana": []
+    }
+  },
+  "supervisado": {
+    "predictoras": [
+      "ruta",
+      "hora",
+      "dia_semana",
+      "mes",
+      "fin_semana"
+    ],
+    "metadatos": [
+      "fecha_apc",
+      "bloque_horario",
+      "anio",
+      "dia_mes",
+      "eventos_observados"
+    ],
+    "objetivo": "passenger_demand",
+    "campos_originales_no_usados_como_predictores": [
+      "act_trip_start_time",
+      "actual_sequence",
+      "block_id",
+      "booking_id",
+      "booking_num",
+      "booking_start_date",
+      "bs_id",
+      "close_date_time",
+      "day_type_vs",
+      "direction_code_id",
+      "dwell_time",
+      "ext_trip_id",
+      "garage_id",
+      "headsign_route",
+      "import_error",
+      "import_trip_error",
+      "insert_date_time",
+      "max_load",
+      "non_rev_distance",
+      "non_rev_seconds",
+      "num_sat",
+      "offs",
+      "ons",
+      "open_date_time",
+      "operator_id",
+      "position_source",
+      "quality_indicator",
+      "raw_max_load",
+      "raw_off",
+      "raw_on",
+      "rev_distance",
+      "rev_seconds",
+      "route_id",
+      "run_id",
+      "sched_time",
+      "seg_arr_time",
+      "seg_dep_time",
+      "start_trip_time",
+      "time_id",
+      "tp_id",
+      "transit_date_time",
+      "variation",
+      "veh_lat",
+      "veh_long",
+      "vehicle_id"
+    ],
+    "bloques_con_demanda_cero": 24
+  },
+  "clustering": {
+    "caracteristicas_propuestas": [
+      "demanda_media",
+      "demanda_desviacion",
+      "indice_07",
+      "indice_11",
+      "indice_17",
+      "indice_21",
+      "indice_laboral",
+      "indice_fin_semana"
+    ],
+    "rutas_elegibles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      17,
+      18,
+      19,
+      20,
+      30,
+      201,
+      217,
+      233,
+      237,
+      243,
+      271,
+      300,
+      310,
+      311,
+      315,
+      318,
+      322,
+      323,
+      324,
+      325,
+      333,
+      335,
+      337,
+      339,
+      345,
+      350,
+      383,
+      392,
+      550,
+      801,
+      803
+    ],
+    "rutas_no_elegibles": [
+      50,
+      51,
+      103,
+      105,
+      111,
+      135,
+      142,
+      150,
+      152,
+      171,
+      228,
+      465,
+      466,
+      490,
+      491,
+      640,
+      641,
+      642,
+      656,
+      661,
+      663,
+      670,
+      671,
+      672,
+      935,
+      980,
+      982,
+      985
+    ]
+  },
+  "bandit": {
+    "rutas_elegibles_calibracion": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      17,
+      18,
+      19,
+      20,
+      30,
+      201,
+      217,
+      233,
+      237,
+      243,
+      271,
+      300,
+      310,
+      311,
+      315,
+      318,
+      322,
+      323,
+      324,
+      325,
+      333,
+      335,
+      337,
+      339,
+      345,
+      350,
+      383,
+      392,
+      550,
+      801,
+      803
+    ],
+    "fechas_calibracion": [
+      "2021-07-02",
+      "2021-07-11",
+      "2021-07-26",
+      "2021-07-31",
+      "2021-08-03",
+      "2021-08-17",
+      "2021-08-21",
+      "2021-08-22",
+      "2021-09-05",
+      "2021-09-14",
+      "2021-09-16",
+      "2021-09-26",
+      "2021-10-02",
+      "2021-10-09",
+      "2021-10-14",
+      "2021-10-15",
+      "2021-11-08",
+      "2021-11-18",
+      "2021-11-21",
+      "2021-11-28"
+    ],
+    "fechas_evaluacion": [
+      "2021-12-05",
+      "2021-12-19",
+      "2021-12-22",
+      "2021-12-28"
+    ],
+    "elegibles_con_presencia_en_evaluacion": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      17,
+      18,
+      19,
+      20,
+      30,
+      201,
+      217,
+      233,
+      237,
+      243,
+      271,
+      300,
+      310,
+      311,
+      315,
+      318,
+      322,
+      323,
+      324,
+      325,
+      333,
+      335,
+      337,
+      339,
+      345,
+      350,
+      383,
+      392,
+      550,
+      801,
+      803
+    ]
+  },
+  "tablas": {
+    "supervised_dataset": {
+      "filas": 1153,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "anio",
+        "mes",
+        "dia_mes",
+        "dia_semana",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados"
+      ]
+    },
+    "supervised_train": {
+      "filas": 828,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "anio",
+        "mes",
+        "dia_mes",
+        "dia_semana",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados"
+      ]
+    },
+    "supervised_validation": {
+      "filas": 143,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "anio",
+        "mes",
+        "dia_mes",
+        "dia_semana",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados"
+      ]
+    },
+    "supervised_test": {
+      "filas": 182,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "anio",
+        "mes",
+        "dia_mes",
+        "dia_semana",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados"
+      ]
+    },
+    "clustering_profiles": {
+      "filas": 67,
+      "columnas": [
+        "ruta",
+        "demanda_media",
+        "demanda_mediana",
+        "demanda_desviacion",
+        "bloques_observados",
+        "demanda_cv",
+        "carga_media",
+        "eventos_carga_valida",
+        "media_07",
+        "bloques_07",
+        "indice_07",
+        "media_11",
+        "bloques_11",
+        "indice_11",
+        "media_17",
+        "bloques_17",
+        "indice_17",
+        "media_21",
+        "bloques_21",
+        "indice_21",
+        "media_laboral",
+        "bloques_laboral",
+        "indice_laboral",
+        "media_fin_semana",
+        "bloques_fin_semana",
+        "indice_fin_semana",
+        "elegible_clustering",
+        "motivo_cobertura"
+      ]
+    },
+    "bandit_demand": {
+      "filas": 1153,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados",
+        "carga_media",
+        "eventos_carga_valida",
+        "tipo_dia",
+        "periodo_bandit",
+        "bloques_calibracion",
+        "elegible_bandit"
+      ]
+    },
+    "bandit_calibration": {
+      "filas": 971,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados",
+        "carga_media",
+        "eventos_carga_valida",
+        "tipo_dia",
+        "periodo_bandit",
+        "bloques_calibracion",
+        "elegible_bandit"
+      ]
+    },
+    "bandit_evaluation": {
+      "filas": 182,
+      "columnas": [
+        "ruta",
+        "fecha_apc",
+        "bloque_horario",
+        "hora",
+        "fin_semana",
+        "passenger_demand",
+        "eventos_observados",
+        "carga_media",
+        "eventos_carga_valida",
+        "tipo_dia",
+        "periodo_bandit",
+        "bloques_calibracion",
+        "elegible_bandit"
+      ]
+    },
+    "exclusiones_eventos": {
+      "filas": 1758,
+      "columnas": [
+        "fila_csv",
+        "route_id",
+        "current_route_id",
+        "headsign_route",
+        "fecha_apc",
+        "fecha_servicio",
+        "bloque_horario",
+        "ons",
+        "offs",
+        "max_load",
+        "motivos"
+      ]
+    }
+  }
+}
