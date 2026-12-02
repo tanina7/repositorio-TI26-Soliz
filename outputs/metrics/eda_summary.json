@@ -1,0 +1,2988 @@
+{
+  "dataset": {
+    "registros": 61668,
+    "columnas": 47,
+    "bytes": 19100225,
+    "memoria_bytes": 29216265,
+    "sha256": "d33b7eaf505424ace66fa9c5571cbbc9fbe51635abcc70f3641c8ed24ff7ef18",
+    "fechas_apc": 24,
+    "fechas_servicio": 41,
+    "primera_fecha_apc": "2021-07-02",
+    "ultima_fecha_apc": "2021-12-28",
+    "primera_fecha_servicio": "2021-06-30",
+    "ultima_fecha_servicio": "2021-12-28",
+    "codigos_ruta_fija": 77,
+    "rutas_viaje_admisibles": 67
+  },
+  "demanda": {
+    "ascensos": 67277,
+    "descensos": 66741,
+    "registros_fuera_del_perfil_por_ruta": 1758,
+    "ascensos_fuera_del_perfil_por_ruta": 3343,
+    "mes": [
+      {
+        "mes": "2021-07",
+        "registros": 10044,
+        "ascensos": 10032,
+        "descensos": 10100,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 2508.0,
+        "desviacion": 597.886834331269
+      },
+      {
+        "mes": "2021-08",
+        "registros": 10591,
+        "ascensos": 11804,
+        "descensos": 11474,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 2951.0,
+        "desviacion": 920.270612374425
+      },
+      {
+        "mes": "2021-09",
+        "registros": 9955,
+        "ascensos": 10398,
+        "descensos": 10267,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 2599.5,
+        "desviacion": 1071.039526192505
+      },
+      {
+        "mes": "2021-10",
+        "registros": 11132,
+        "ascensos": 13125,
+        "descensos": 12830,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 3281.25,
+        "desviacion": 702.852461995641
+      },
+      {
+        "mes": "2021-11",
+        "registros": 10894,
+        "ascensos": 12585,
+        "descensos": 12689,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 3146.25,
+        "desviacion": 1850.015562997602
+      },
+      {
+        "mes": "2021-12",
+        "registros": 9052,
+        "ascensos": 9333,
+        "descensos": 9381,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 2333.25,
+        "desviacion": 1081.487054938708
+      }
+    ],
+    "dia": [
+      {
+        "dia": "Lunes",
+        "registros": 5243,
+        "ascensos": 5680,
+        "descensos": 5569,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 2840.0,
+        "desviacion": 1589.576044107359
+      },
+      {
+        "dia": "Martes",
+        "registros": 10975,
+        "ascensos": 11104,
+        "descensos": 10794,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 2776.0,
+        "desviacion": 937.76222999223
+      },
+      {
+        "dia": "Miércoles",
+        "registros": 3265,
+        "ascensos": 3645,
+        "descensos": 3751,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 3645.0,
+        "desviacion": null
+      },
+      {
+        "dia": "Jueves",
+        "registros": 10838,
+        "ascensos": 13130,
+        "descensos": 13051,
+        "fechas": 3,
+        "bloques": 3,
+        "media": 4376.666666666667,
+        "desviacion": 832.697624190998
+      },
+      {
+        "dia": "Viernes",
+        "registros": 6657,
+        "ascensos": 6960,
+        "descensos": 6737,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 3480.0,
+        "desviacion": 459.619407771256
+      },
+      {
+        "dia": "Sábado",
+        "registros": 9392,
+        "ascensos": 11415,
+        "descensos": 11266,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 2853.75,
+        "desviacion": 481.232705316946
+      },
+      {
+        "dia": "Domingo",
+        "registros": 15298,
+        "ascensos": 15343,
+        "descensos": 15573,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 1917.875,
+        "desviacion": 583.957786512494
+      }
+    ],
+    "hora": [
+      {
+        "hora": 7,
+        "registros": 19704,
+        "ascensos": 21157,
+        "descensos": 20154,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 3526.166666666667,
+        "desviacion": 635.581439838096
+      },
+      {
+        "hora": 11,
+        "registros": 15677,
+        "ascensos": 16334,
+        "descensos": 16137,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 2722.333333333333,
+        "desviacion": 663.27842318793
+      },
+      {
+        "hora": 17,
+        "registros": 16954,
+        "ascensos": 20393,
+        "descensos": 20831,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 3398.833333333333,
+        "desviacion": 1045.212019958949
+      },
+      {
+        "hora": 21,
+        "registros": 9333,
+        "ascensos": 9393,
+        "descensos": 9619,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 1565.5,
+        "desviacion": 448.540187720119
+      }
+    ],
+    "tipo_dia": [
+      {
+        "tipo": "Laboral",
+        "registros": 36978,
+        "ascensos": 40519,
+        "descensos": 39902,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 3376.583333333333,
+        "desviacion": 1039.03578189618
+      },
+      {
+        "tipo": "Fin de semana",
+        "registros": 24690,
+        "ascensos": 26758,
+        "descensos": 26839,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 2229.833333333333,
+        "desviacion": 701.779145954744
+      }
+    ],
+    "fecha": [
+      {
+        "fecha": "2021-07-02T00:00:00.000",
+        "registros": 3215,
+        "ascensos": 3155
+      },
+      {
+        "fecha": "2021-07-11T00:00:00.000",
+        "registros": 2504,
+        "ascensos": 2491
+      },
+      {
+        "fecha": "2021-07-26T00:00:00.000",
+        "registros": 1745,
+        "ascensos": 1716
+      },
+      {
+        "fecha": "2021-07-31T00:00:00.000",
+        "registros": 2580,
+        "ascensos": 2670
+      },
+      {
+        "fecha": "2021-08-03T00:00:00.000",
+        "registros": 3292,
+        "ascensos": 3360
+      },
+      {
+        "fecha": "2021-08-17T00:00:00.000",
+        "registros": 3398,
+        "ascensos": 3699
+      },
+      {
+        "fecha": "2021-08-21T00:00:00.000",
+        "registros": 2457,
+        "ascensos": 3129
+      },
+      {
+        "fecha": "2021-08-22T00:00:00.000",
+        "registros": 1444,
+        "ascensos": 1616
+      },
+      {
+        "fecha": "2021-09-05T00:00:00.000",
+        "registros": 2307,
+        "ascensos": 2473
+      },
+      {
+        "fecha": "2021-09-14T00:00:00.000",
+        "registros": 1817,
+        "ascensos": 1629
+      },
+      {
+        "fecha": "2021-09-16T00:00:00.000",
+        "registros": 3683,
+        "ascensos": 4118
+      },
+      {
+        "fecha": "2021-09-26T00:00:00.000",
+        "registros": 2148,
+        "ascensos": 2178
+      },
+      {
+        "fecha": "2021-10-02T00:00:00.000",
+        "registros": 1754,
+        "ascensos": 2269
+      },
+      {
+        "fecha": "2021-10-09T00:00:00.000",
+        "registros": 2601,
+        "ascensos": 3347
+      },
+      {
+        "fecha": "2021-10-14T00:00:00.000",
+        "registros": 3335,
+        "ascensos": 3704
+      },
+      {
+        "fecha": "2021-10-15T00:00:00.000",
+        "registros": 3442,
+        "ascensos": 3805
+      },
+      {
+        "fecha": "2021-11-08T00:00:00.000",
+        "registros": 3498,
+        "ascensos": 3964
+      },
+      {
+        "fecha": "2021-11-18T00:00:00.000",
+        "registros": 3820,
+        "ascensos": 5308
+      },
+      {
+        "fecha": "2021-11-21T00:00:00.000",
+        "registros": 2147,
+        "ascensos": 2150
+      },
+      {
+        "fecha": "2021-11-28T00:00:00.000",
+        "registros": 1429,
+        "ascensos": 1163
+      },
+      {
+        "fecha": "2021-12-05T00:00:00.000",
+        "registros": 2175,
+        "ascensos": 2272
+      },
+      {
+        "fecha": "2021-12-19T00:00:00.000",
+        "registros": 1144,
+        "ascensos": 1000
+      },
+      {
+        "fecha": "2021-12-22T00:00:00.000",
+        "registros": 3265,
+        "ascensos": 3645
+      },
+      {
+        "fecha": "2021-12-28T00:00:00.000",
+        "registros": 2468,
+        "ascensos": 2416
+      }
+    ],
+    "ruta": [
+      {
+        "ruta": 1,
+        "registros": 2966,
+        "ascensos": 3253,
+        "descensos": 3248,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 135.541666666667,
+        "desviacion": 38.461702201435,
+        "carga_media_evento": 8.163182737694
+      },
+      {
+        "ruta": 2,
+        "registros": 1121,
+        "ascensos": 843,
+        "descensos": 832,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 35.125,
+        "desviacion": 15.428129306985,
+        "carga_media_evento": 2.486173059768
+      },
+      {
+        "ruta": 3,
+        "registros": 2561,
+        "ascensos": 2447,
+        "descensos": 2443,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 101.958333333333,
+        "desviacion": 35.941352187994,
+        "carga_media_evento": 6.442795782897
+      },
+      {
+        "ruta": 4,
+        "registros": 1410,
+        "ascensos": 1381,
+        "descensos": 1294,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 57.541666666667,
+        "desviacion": 26.189907061386,
+        "carga_media_evento": 3.285106382979
+      },
+      {
+        "ruta": 5,
+        "registros": 609,
+        "ascensos": 471,
+        "descensos": 432,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 19.625,
+        "desviacion": 9.314843227228,
+        "carga_media_evento": 2.064039408867
+      },
+      {
+        "ruta": 6,
+        "registros": 690,
+        "ascensos": 562,
+        "descensos": 490,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 23.416666666667,
+        "desviacion": 8.642245414075,
+        "carga_media_evento": 3.669565217391
+      },
+      {
+        "ruta": 7,
+        "registros": 4352,
+        "ascensos": 4871,
+        "descensos": 4794,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 202.958333333333,
+        "desviacion": 103.996855791378,
+        "carga_media_evento": 7.512178308824
+      },
+      {
+        "ruta": 10,
+        "registros": 4271,
+        "ascensos": 4699,
+        "descensos": 4631,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 195.791666666667,
+        "desviacion": 81.946949523651,
+        "carga_media_evento": 7.983142121283
+      },
+      {
+        "ruta": 17,
+        "registros": 1010,
+        "ascensos": 1203,
+        "descensos": 1134,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 50.125,
+        "desviacion": 29.478529401111,
+        "carga_media_evento": 3.970297029703
+      },
+      {
+        "ruta": 18,
+        "registros": 919,
+        "ascensos": 767,
+        "descensos": 813,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 31.958333333333,
+        "desviacion": 13.241828215649,
+        "carga_media_evento": 2.511425462459
+      },
+      {
+        "ruta": 19,
+        "registros": 713,
+        "ascensos": 583,
+        "descensos": 573,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 24.291666666667,
+        "desviacion": 13.245111211858,
+        "carga_media_evento": 3.932678821879
+      },
+      {
+        "ruta": 20,
+        "registros": 3728,
+        "ascensos": 4214,
+        "descensos": 4209,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 175.583333333333,
+        "desviacion": 66.067762754329,
+        "carga_media_evento": 6.886534334764
+      },
+      {
+        "ruta": 30,
+        "registros": 638,
+        "ascensos": 702,
+        "descensos": 645,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 29.25,
+        "desviacion": 12.508258141689,
+        "carga_media_evento": 3.916927899687
+      },
+      {
+        "ruta": 50,
+        "registros": 97,
+        "ascensos": 57,
+        "descensos": 47,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 5.7,
+        "desviacion": 2.584139659109,
+        "carga_media_evento": 2.19587628866
+      },
+      {
+        "ruta": 51,
+        "registros": 53,
+        "ascensos": 35,
+        "descensos": 35,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 3.888888888889,
+        "desviacion": 2.758824226208,
+        "carga_media_evento": 0.943396226415
+      },
+      {
+        "ruta": 103,
+        "registros": 33,
+        "ascensos": 21,
+        "descensos": 5,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 2.625,
+        "desviacion": 1.685018016012,
+        "carga_media_evento": 1.212121212121
+      },
+      {
+        "ruta": 105,
+        "registros": 34,
+        "ascensos": 15,
+        "descensos": 28,
+        "fechas": 7,
+        "bloques": 7,
+        "media": 2.142857142857,
+        "desviacion": 1.951800145897,
+        "carga_media_evento": 2.470588235294
+      },
+      {
+        "ruta": 111,
+        "registros": 37,
+        "ascensos": 4,
+        "descensos": 39,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 0.5,
+        "desviacion": 1.06904496765,
+        "carga_media_evento": 1.810810810811
+      },
+      {
+        "ruta": 135,
+        "registros": 11,
+        "ascensos": 5,
+        "descensos": 5,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 0.833333333333,
+        "desviacion": 0.752772652709,
+        "carga_media_evento": 0.454545454545
+      },
+      {
+        "ruta": 142,
+        "registros": 61,
+        "ascensos": 29,
+        "descensos": 50,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 3.625,
+        "desviacion": 3.96187185197,
+        "carga_media_evento": 2.754098360656
+      },
+      {
+        "ruta": 150,
+        "registros": 31,
+        "ascensos": 25,
+        "descensos": 22,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 3.125,
+        "desviacion": 1.642080561796,
+        "carga_media_evento": 1.225806451613
+      },
+      {
+        "ruta": 152,
+        "registros": 34,
+        "ascensos": 36,
+        "descensos": 20,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 4.5,
+        "desviacion": 1.772810520856,
+        "carga_media_evento": 1.823529411765
+      },
+      {
+        "ruta": 171,
+        "registros": 47,
+        "ascensos": 29,
+        "descensos": 19,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 3.625,
+        "desviacion": 2.263846284534,
+        "carga_media_evento": 1.510638297872
+      },
+      {
+        "ruta": 201,
+        "registros": 428,
+        "ascensos": 356,
+        "descensos": 352,
+        "fechas": 20,
+        "bloques": 20,
+        "media": 17.8,
+        "desviacion": 11.478125649297,
+        "carga_media_evento": 1.927570093458
+      },
+      {
+        "ruta": 217,
+        "registros": 408,
+        "ascensos": 253,
+        "descensos": 257,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 10.541666666667,
+        "desviacion": 5.372872008823,
+        "carga_media_evento": 0.90931372549
+      },
+      {
+        "ruta": 228,
+        "registros": 349,
+        "ascensos": 229,
+        "descensos": 228,
+        "fechas": 13,
+        "bloques": 13,
+        "media": 17.615384615385,
+        "desviacion": 6.652549154753,
+        "carga_media_evento": 1.681948424069
+      },
+      {
+        "ruta": 233,
+        "registros": 112,
+        "ascensos": 86,
+        "descensos": 80,
+        "fechas": 17,
+        "bloques": 17,
+        "media": 5.058823529412,
+        "desviacion": 2.838806708709,
+        "carga_media_evento": 1.401785714286
+      },
+      {
+        "ruta": 237,
+        "registros": 172,
+        "ascensos": 202,
+        "descensos": 242,
+        "fechas": 23,
+        "bloques": 23,
+        "media": 8.782608695652,
+        "desviacion": 5.37634990862,
+        "carga_media_evento": 1.622093023256
+      },
+      {
+        "ruta": 243,
+        "registros": 433,
+        "ascensos": 321,
+        "descensos": 368,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 13.375,
+        "desviacion": 4.688677388366,
+        "carga_media_evento": 2.207852193995
+      },
+      {
+        "ruta": 271,
+        "registros": 535,
+        "ascensos": 626,
+        "descensos": 642,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 26.083333333333,
+        "desviacion": 22.765184453204,
+        "carga_media_evento": 3.27476635514
+      },
+      {
+        "ruta": 300,
+        "registros": 5027,
+        "ascensos": 6011,
+        "descensos": 6054,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 250.458333333333,
+        "desviacion": 112.876222769309,
+        "carga_media_evento": 8.360254625025
+      },
+      {
+        "ruta": 310,
+        "registros": 972,
+        "ascensos": 998,
+        "descensos": 986,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 41.583333333333,
+        "desviacion": 14.434007749414,
+        "carga_media_evento": 3.990740740741
+      },
+      {
+        "ruta": 311,
+        "registros": 1980,
+        "ascensos": 1727,
+        "descensos": 1767,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 71.958333333333,
+        "desviacion": 32.563622230238,
+        "carga_media_evento": 4.326262626263
+      },
+      {
+        "ruta": 315,
+        "registros": 688,
+        "ascensos": 733,
+        "descensos": 760,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 30.541666666667,
+        "desviacion": 12.304043756165,
+        "carga_media_evento": 3.738372093023
+      },
+      {
+        "ruta": 318,
+        "registros": 1015,
+        "ascensos": 825,
+        "descensos": 803,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 34.375,
+        "desviacion": 9.324173818162,
+        "carga_media_evento": 3.258128078818
+      },
+      {
+        "ruta": 322,
+        "registros": 505,
+        "ascensos": 321,
+        "descensos": 329,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 13.375,
+        "desviacion": 7.388666409058,
+        "carga_media_evento": 1.910891089109
+      },
+      {
+        "ruta": 323,
+        "registros": 520,
+        "ascensos": 469,
+        "descensos": 462,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 19.541666666667,
+        "desviacion": 6.553984295444,
+        "carga_media_evento": 2.409615384615
+      },
+      {
+        "ruta": 324,
+        "registros": 1182,
+        "ascensos": 1147,
+        "descensos": 1127,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 47.791666666667,
+        "desviacion": 19.573671683882,
+        "carga_media_evento": 5.030456852792
+      },
+      {
+        "ruta": 325,
+        "registros": 2142,
+        "ascensos": 2479,
+        "descensos": 2496,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 103.291666666667,
+        "desviacion": 48.043892220657,
+        "carga_media_evento": 6.548085901027
+      },
+      {
+        "ruta": 333,
+        "registros": 1892,
+        "ascensos": 1611,
+        "descensos": 1548,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 67.125,
+        "desviacion": 33.716609891991,
+        "carga_media_evento": 3.758985200846
+      },
+      {
+        "ruta": 335,
+        "registros": 777,
+        "ascensos": 511,
+        "descensos": 509,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 21.291666666667,
+        "desviacion": 7.876653265611,
+        "carga_media_evento": 1.824967824968
+      },
+      {
+        "ruta": 337,
+        "registros": 1617,
+        "ascensos": 1434,
+        "descensos": 1385,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 59.75,
+        "desviacion": 30.703703218087,
+        "carga_media_evento": 3.82807668522
+      },
+      {
+        "ruta": 339,
+        "registros": 248,
+        "ascensos": 207,
+        "descensos": 278,
+        "fechas": 21,
+        "bloques": 21,
+        "media": 9.857142857143,
+        "desviacion": 5.841966400842,
+        "carga_media_evento": 2.879032258065
+      },
+      {
+        "ruta": 345,
+        "registros": 309,
+        "ascensos": 168,
+        "descensos": 163,
+        "fechas": 23,
+        "bloques": 23,
+        "media": 7.304347826087,
+        "desviacion": 4.865787636967,
+        "carga_media_evento": 1.009708737864
+      },
+      {
+        "ruta": 350,
+        "registros": 1162,
+        "ascensos": 1084,
+        "descensos": 1121,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 45.166666666667,
+        "desviacion": 16.110128239218,
+        "carga_media_evento": 5.493975903614
+      },
+      {
+        "ruta": 383,
+        "registros": 1565,
+        "ascensos": 1524,
+        "descensos": 1578,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 63.5,
+        "desviacion": 18.053061886513,
+        "carga_media_evento": 6.564217252396
+      },
+      {
+        "ruta": 392,
+        "registros": 561,
+        "ascensos": 413,
+        "descensos": 407,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 17.208333333333,
+        "desviacion": 9.886218632044,
+        "carga_media_evento": 1.885918003565
+      },
+      {
+        "ruta": 465,
+        "registros": 125,
+        "ascensos": 74,
+        "descensos": 67,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 7.4,
+        "desviacion": 4.351245032555,
+        "carga_media_evento": 0.888
+      },
+      {
+        "ruta": 466,
+        "registros": 65,
+        "ascensos": 36,
+        "descensos": 43,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 3.6,
+        "desviacion": 2.503331114069,
+        "carga_media_evento": 0.707692307692
+      },
+      {
+        "ruta": 490,
+        "registros": 14,
+        "ascensos": 13,
+        "descensos": 6,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 13.0,
+        "desviacion": null,
+        "carga_media_evento": 1.0
+      },
+      {
+        "ruta": 491,
+        "registros": 13,
+        "ascensos": 13,
+        "descensos": 13,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 13.0,
+        "desviacion": null,
+        "carga_media_evento": 1.307692307692
+      },
+      {
+        "ruta": 550,
+        "registros": 715,
+        "ascensos": 1467,
+        "descensos": 1331,
+        "fechas": 15,
+        "bloques": 15,
+        "media": 97.8,
+        "desviacion": 52.13608566599,
+        "carga_media_evento": 6.464335664336
+      },
+      {
+        "ruta": 640,
+        "registros": 109,
+        "ascensos": 66,
+        "descensos": 69,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 6.6,
+        "desviacion": 5.168279318217,
+        "carga_media_evento": 1.05504587156
+      },
+      {
+        "ruta": 641,
+        "registros": 155,
+        "ascensos": 147,
+        "descensos": 134,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 13.363636363636,
+        "desviacion": 13.625510832792,
+        "carga_media_evento": 2.193548387097
+      },
+      {
+        "ruta": 642,
+        "registros": 187,
+        "ascensos": 266,
+        "descensos": 238,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 24.181818181818,
+        "desviacion": 30.360560540999,
+        "carga_media_evento": 4.807486631016
+      },
+      {
+        "ruta": 656,
+        "registros": 328,
+        "ascensos": 339,
+        "descensos": 293,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 30.818181818182,
+        "desviacion": 37.311709105368,
+        "carga_media_evento": 3.414634146341
+      },
+      {
+        "ruta": 661,
+        "registros": 238,
+        "ascensos": 226,
+        "descensos": 228,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 22.6,
+        "desviacion": 16.304055391902,
+        "carga_media_evento": 1.72268907563
+      },
+      {
+        "ruta": 663,
+        "registros": 262,
+        "ascensos": 205,
+        "descensos": 180,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 18.636363636364,
+        "desviacion": 13.68409826969,
+        "carga_media_evento": 1.767175572519
+      },
+      {
+        "ruta": 670,
+        "registros": 203,
+        "ascensos": 333,
+        "descensos": 297,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 30.272727272727,
+        "desviacion": 28.59052608502,
+        "carga_media_evento": 3.064039408867
+      },
+      {
+        "ruta": 671,
+        "registros": 163,
+        "ascensos": 120,
+        "descensos": 120,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 10.909090909091,
+        "desviacion": 10.241626291313,
+        "carga_media_evento": 1.38036809816
+      },
+      {
+        "ruta": 672,
+        "registros": 158,
+        "ascensos": 140,
+        "descensos": 125,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 14.0,
+        "desviacion": 13.678856352455,
+        "carga_media_evento": 1.189873417722
+      },
+      {
+        "ruta": 801,
+        "registros": 3697,
+        "ascensos": 5842,
+        "descensos": 5996,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 243.416666666667,
+        "desviacion": 87.918399254856,
+        "carga_media_evento": 9.96835271842
+      },
+      {
+        "ruta": 803,
+        "registros": 3131,
+        "ascensos": 4209,
+        "descensos": 4236,
+        "fechas": 24,
+        "bloques": 24,
+        "media": 175.375,
+        "desviacion": 76.151343874636,
+        "carga_media_evento": 7.636218460556
+      },
+      {
+        "ruta": 935,
+        "registros": 53,
+        "ascensos": 62,
+        "descensos": 81,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 7.75,
+        "desviacion": 4.743416490253,
+        "carga_media_evento": 1.981132075472
+      },
+      {
+        "ruta": 980,
+        "registros": 33,
+        "ascensos": 54,
+        "descensos": 32,
+        "fechas": 7,
+        "bloques": 7,
+        "media": 7.714285714286,
+        "desviacion": 5.122313465427,
+        "carga_media_evento": 5.30303030303
+      },
+      {
+        "ruta": 982,
+        "registros": 109,
+        "ascensos": 125,
+        "descensos": 88,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 15.625,
+        "desviacion": 7.818247885556,
+        "carga_media_evento": 3.669724770642
+      },
+      {
+        "ruta": 985,
+        "registros": 127,
+        "ascensos": 210,
+        "descensos": 256,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 26.25,
+        "desviacion": 17.612901115781,
+        "carga_media_evento": 7.858267716535
+      }
+    ],
+    "ruta_tipo_dia": [
+      {
+        "ruta": 1,
+        "tipo": "Fin de semana",
+        "registros": 1364,
+        "ascensos": 1491,
+        "descensos": 1522,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 124.25,
+        "desviacion": 37.09723096748
+      },
+      {
+        "ruta": 1,
+        "tipo": "Laboral",
+        "registros": 1602,
+        "ascensos": 1762,
+        "descensos": 1726,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 146.833333333333,
+        "desviacion": 37.930159104556
+      },
+      {
+        "ruta": 2,
+        "tipo": "Fin de semana",
+        "registros": 477,
+        "ascensos": 369,
+        "descensos": 372,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 30.75,
+        "desviacion": 13.883443376915
+      },
+      {
+        "ruta": 2,
+        "tipo": "Laboral",
+        "registros": 644,
+        "ascensos": 474,
+        "descensos": 460,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 39.5,
+        "desviacion": 16.222879466415
+      },
+      {
+        "ruta": 3,
+        "tipo": "Fin de semana",
+        "registros": 1189,
+        "ascensos": 1211,
+        "descensos": 1188,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 100.916666666667,
+        "desviacion": 42.847421336079
+      },
+      {
+        "ruta": 3,
+        "tipo": "Laboral",
+        "registros": 1372,
+        "ascensos": 1236,
+        "descensos": 1255,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 103.0,
+        "desviacion": 29.37221940418
+      },
+      {
+        "ruta": 4,
+        "tipo": "Fin de semana",
+        "registros": 608,
+        "ascensos": 669,
+        "descensos": 644,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 55.75,
+        "desviacion": 29.760025048865
+      },
+      {
+        "ruta": 4,
+        "tipo": "Laboral",
+        "registros": 802,
+        "ascensos": 712,
+        "descensos": 650,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 59.333333333333,
+        "desviacion": 23.270478111013
+      },
+      {
+        "ruta": 5,
+        "tipo": "Fin de semana",
+        "registros": 276,
+        "ascensos": 231,
+        "descensos": 216,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 19.25,
+        "desviacion": 11.103848636642
+      },
+      {
+        "ruta": 5,
+        "tipo": "Laboral",
+        "registros": 333,
+        "ascensos": 240,
+        "descensos": 216,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 20.0,
+        "desviacion": 7.603826787755
+      },
+      {
+        "ruta": 6,
+        "tipo": "Fin de semana",
+        "registros": 291,
+        "ascensos": 229,
+        "descensos": 189,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 19.083333333333,
+        "desviacion": 7.48888064622
+      },
+      {
+        "ruta": 6,
+        "tipo": "Laboral",
+        "registros": 399,
+        "ascensos": 333,
+        "descensos": 301,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 27.75,
+        "desviacion": 7.688539286733
+      },
+      {
+        "ruta": 7,
+        "tipo": "Fin de semana",
+        "registros": 1643,
+        "ascensos": 1715,
+        "descensos": 1673,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 142.916666666667,
+        "desviacion": 48.642402627063
+      },
+      {
+        "ruta": 7,
+        "tipo": "Laboral",
+        "registros": 2709,
+        "ascensos": 3156,
+        "descensos": 3121,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 263.0,
+        "desviacion": 111.276069468523
+      },
+      {
+        "ruta": 10,
+        "tipo": "Fin de semana",
+        "registros": 1720,
+        "ascensos": 1845,
+        "descensos": 1854,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 153.75,
+        "desviacion": 70.340890732851
+      },
+      {
+        "ruta": 10,
+        "tipo": "Laboral",
+        "registros": 2551,
+        "ascensos": 2854,
+        "descensos": 2777,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 237.833333333333,
+        "desviacion": 72.366282120051
+      },
+      {
+        "ruta": 17,
+        "tipo": "Fin de semana",
+        "registros": 372,
+        "ascensos": 499,
+        "descensos": 440,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 41.583333333333,
+        "desviacion": 29.469424319063
+      },
+      {
+        "ruta": 17,
+        "tipo": "Laboral",
+        "registros": 638,
+        "ascensos": 704,
+        "descensos": 694,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 58.666666666667,
+        "desviacion": 28.095076674274
+      },
+      {
+        "ruta": 18,
+        "tipo": "Fin de semana",
+        "registros": 365,
+        "ascensos": 293,
+        "descensos": 330,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 24.416666666667,
+        "desviacion": 10.723452067428
+      },
+      {
+        "ruta": 18,
+        "tipo": "Laboral",
+        "registros": 554,
+        "ascensos": 474,
+        "descensos": 483,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 39.5,
+        "desviacion": 11.293602372381
+      },
+      {
+        "ruta": 19,
+        "tipo": "Fin de semana",
+        "registros": 304,
+        "ascensos": 243,
+        "descensos": 240,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 20.25,
+        "desviacion": 12.314994555788
+      },
+      {
+        "ruta": 19,
+        "tipo": "Laboral",
+        "registros": 409,
+        "ascensos": 340,
+        "descensos": 333,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 28.333333333333,
+        "desviacion": 13.398326444566
+      },
+      {
+        "ruta": 20,
+        "tipo": "Fin de semana",
+        "registros": 1438,
+        "ascensos": 1613,
+        "descensos": 1615,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 134.416666666667,
+        "desviacion": 46.002881991405
+      },
+      {
+        "ruta": 20,
+        "tipo": "Laboral",
+        "registros": 2290,
+        "ascensos": 2601,
+        "descensos": 2594,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 216.75,
+        "desviacion": 57.558073440498
+      },
+      {
+        "ruta": 30,
+        "tipo": "Fin de semana",
+        "registros": 301,
+        "ascensos": 370,
+        "descensos": 347,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 30.833333333333,
+        "desviacion": 13.570243739576
+      },
+      {
+        "ruta": 30,
+        "tipo": "Laboral",
+        "registros": 337,
+        "ascensos": 332,
+        "descensos": 298,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 27.666666666667,
+        "desviacion": 11.726685444539
+      },
+      {
+        "ruta": 50,
+        "tipo": "Laboral",
+        "registros": 97,
+        "ascensos": 57,
+        "descensos": 47,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 5.7,
+        "desviacion": 2.584139659109
+      },
+      {
+        "ruta": 51,
+        "tipo": "Laboral",
+        "registros": 53,
+        "ascensos": 35,
+        "descensos": 35,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 3.888888888889,
+        "desviacion": 2.758824226208
+      },
+      {
+        "ruta": 103,
+        "tipo": "Laboral",
+        "registros": 33,
+        "ascensos": 21,
+        "descensos": 5,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 2.625,
+        "desviacion": 1.685018016012
+      },
+      {
+        "ruta": 105,
+        "tipo": "Laboral",
+        "registros": 34,
+        "ascensos": 15,
+        "descensos": 28,
+        "fechas": 7,
+        "bloques": 7,
+        "media": 2.142857142857,
+        "desviacion": 1.951800145897
+      },
+      {
+        "ruta": 111,
+        "tipo": "Laboral",
+        "registros": 37,
+        "ascensos": 4,
+        "descensos": 39,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 0.5,
+        "desviacion": 1.06904496765
+      },
+      {
+        "ruta": 135,
+        "tipo": "Laboral",
+        "registros": 11,
+        "ascensos": 5,
+        "descensos": 5,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 0.833333333333,
+        "desviacion": 0.752772652709
+      },
+      {
+        "ruta": 142,
+        "tipo": "Laboral",
+        "registros": 61,
+        "ascensos": 29,
+        "descensos": 50,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 3.625,
+        "desviacion": 3.96187185197
+      },
+      {
+        "ruta": 150,
+        "tipo": "Laboral",
+        "registros": 31,
+        "ascensos": 25,
+        "descensos": 22,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 3.125,
+        "desviacion": 1.642080561796
+      },
+      {
+        "ruta": 152,
+        "tipo": "Laboral",
+        "registros": 34,
+        "ascensos": 36,
+        "descensos": 20,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 4.5,
+        "desviacion": 1.772810520856
+      },
+      {
+        "ruta": 171,
+        "tipo": "Laboral",
+        "registros": 47,
+        "ascensos": 29,
+        "descensos": 19,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 3.625,
+        "desviacion": 2.263846284534
+      },
+      {
+        "ruta": 201,
+        "tipo": "Fin de semana",
+        "registros": 173,
+        "ascensos": 160,
+        "descensos": 146,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 20.0,
+        "desviacion": 9.007933011677
+      },
+      {
+        "ruta": 201,
+        "tipo": "Laboral",
+        "registros": 255,
+        "ascensos": 196,
+        "descensos": 206,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 16.333333333333,
+        "desviacion": 13.04072873963
+      },
+      {
+        "ruta": 217,
+        "tipo": "Fin de semana",
+        "registros": 182,
+        "ascensos": 142,
+        "descensos": 152,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 11.833333333333,
+        "desviacion": 5.936533015357
+      },
+      {
+        "ruta": 217,
+        "tipo": "Laboral",
+        "registros": 226,
+        "ascensos": 111,
+        "descensos": 105,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 9.25,
+        "desviacion": 4.6343578549
+      },
+      {
+        "ruta": 228,
+        "tipo": "Fin de semana",
+        "registros": 55,
+        "ascensos": 28,
+        "descensos": 30,
+        "fechas": 3,
+        "bloques": 3,
+        "media": 9.333333333333,
+        "desviacion": 1.527525231652
+      },
+      {
+        "ruta": 228,
+        "tipo": "Laboral",
+        "registros": 294,
+        "ascensos": 201,
+        "descensos": 198,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 20.1,
+        "desviacion": 5.363456596885
+      },
+      {
+        "ruta": 233,
+        "tipo": "Fin de semana",
+        "registros": 45,
+        "ascensos": 33,
+        "descensos": 26,
+        "fechas": 6,
+        "bloques": 6,
+        "media": 5.5,
+        "desviacion": 2.588435821109
+      },
+      {
+        "ruta": 233,
+        "tipo": "Laboral",
+        "registros": 67,
+        "ascensos": 53,
+        "descensos": 54,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 4.818181818182,
+        "desviacion": 3.060005941765
+      },
+      {
+        "ruta": 237,
+        "tipo": "Fin de semana",
+        "registros": 64,
+        "ascensos": 70,
+        "descensos": 118,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 6.363636363636,
+        "desviacion": 5.643983119619
+      },
+      {
+        "ruta": 237,
+        "tipo": "Laboral",
+        "registros": 108,
+        "ascensos": 132,
+        "descensos": 124,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 11.0,
+        "desviacion": 4.199567077255
+      },
+      {
+        "ruta": 243,
+        "tipo": "Fin de semana",
+        "registros": 203,
+        "ascensos": 142,
+        "descensos": 156,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 11.833333333333,
+        "desviacion": 3.713203305487
+      },
+      {
+        "ruta": 243,
+        "tipo": "Laboral",
+        "registros": 230,
+        "ascensos": 179,
+        "descensos": 212,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 14.916666666667,
+        "desviacion": 5.195423393952
+      },
+      {
+        "ruta": 271,
+        "tipo": "Fin de semana",
+        "registros": 161,
+        "ascensos": 124,
+        "descensos": 137,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 10.333333333333,
+        "desviacion": 5.140451577852
+      },
+      {
+        "ruta": 271,
+        "tipo": "Laboral",
+        "registros": 374,
+        "ascensos": 502,
+        "descensos": 505,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 41.833333333333,
+        "desviacion": 22.714966365146
+      },
+      {
+        "ruta": 300,
+        "tipo": "Fin de semana",
+        "registros": 2235,
+        "ascensos": 2540,
+        "descensos": 2609,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 211.666666666667,
+        "desviacion": 97.246952121749
+      },
+      {
+        "ruta": 300,
+        "tipo": "Laboral",
+        "registros": 2792,
+        "ascensos": 3471,
+        "descensos": 3445,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 289.25,
+        "desviacion": 117.899128688275
+      },
+      {
+        "ruta": 310,
+        "tipo": "Fin de semana",
+        "registros": 481,
+        "ascensos": 478,
+        "descensos": 488,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 39.833333333333,
+        "desviacion": 14.502873278538
+      },
+      {
+        "ruta": 310,
+        "tipo": "Laboral",
+        "registros": 491,
+        "ascensos": 520,
+        "descensos": 498,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 43.333333333333,
+        "desviacion": 14.785332617363
+      },
+      {
+        "ruta": 311,
+        "tipo": "Fin de semana",
+        "registros": 780,
+        "ascensos": 642,
+        "descensos": 668,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 53.5,
+        "desviacion": 21.305142358339
+      },
+      {
+        "ruta": 311,
+        "tipo": "Laboral",
+        "registros": 1200,
+        "ascensos": 1085,
+        "descensos": 1099,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 90.416666666667,
+        "desviacion": 31.935896968013
+      },
+      {
+        "ruta": 315,
+        "tipo": "Fin de semana",
+        "registros": 296,
+        "ascensos": 289,
+        "descensos": 307,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 24.083333333333,
+        "desviacion": 11.016172684107
+      },
+      {
+        "ruta": 315,
+        "tipo": "Laboral",
+        "registros": 392,
+        "ascensos": 444,
+        "descensos": 453,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 37.0,
+        "desviacion": 10.206949504226
+      },
+      {
+        "ruta": 318,
+        "tipo": "Fin de semana",
+        "registros": 457,
+        "ascensos": 382,
+        "descensos": 373,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 31.833333333333,
+        "desviacion": 8.321203292939
+      },
+      {
+        "ruta": 318,
+        "tipo": "Laboral",
+        "registros": 558,
+        "ascensos": 443,
+        "descensos": 430,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 36.916666666667,
+        "desviacion": 9.922044632885
+      },
+      {
+        "ruta": 322,
+        "tipo": "Fin de semana",
+        "registros": 220,
+        "ascensos": 138,
+        "descensos": 144,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 11.5,
+        "desviacion": 6.346079677464
+      },
+      {
+        "ruta": 322,
+        "tipo": "Laboral",
+        "registros": 285,
+        "ascensos": 183,
+        "descensos": 185,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 15.25,
+        "desviacion": 8.136617568409
+      },
+      {
+        "ruta": 323,
+        "tipo": "Fin de semana",
+        "registros": 234,
+        "ascensos": 190,
+        "descensos": 192,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 15.833333333333,
+        "desviacion": 5.322906474224
+      },
+      {
+        "ruta": 323,
+        "tipo": "Laboral",
+        "registros": 286,
+        "ascensos": 279,
+        "descensos": 270,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 23.25,
+        "desviacion": 5.610461008444
+      },
+      {
+        "ruta": 324,
+        "tipo": "Fin de semana",
+        "registros": 498,
+        "ascensos": 452,
+        "descensos": 463,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 37.666666666667,
+        "desviacion": 13.963154979076
+      },
+      {
+        "ruta": 324,
+        "tipo": "Laboral",
+        "registros": 684,
+        "ascensos": 695,
+        "descensos": 664,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 57.916666666667,
+        "desviacion": 19.556251422422
+      },
+      {
+        "ruta": 325,
+        "tipo": "Fin de semana",
+        "registros": 803,
+        "ascensos": 896,
+        "descensos": 886,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 74.666666666667,
+        "desviacion": 29.367060500231
+      },
+      {
+        "ruta": 325,
+        "tipo": "Laboral",
+        "registros": 1339,
+        "ascensos": 1583,
+        "descensos": 1610,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 131.916666666667,
+        "desviacion": 46.648508372008
+      },
+      {
+        "ruta": 333,
+        "tipo": "Fin de semana",
+        "registros": 746,
+        "ascensos": 644,
+        "descensos": 646,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 53.666666666667,
+        "desviacion": 28.589042189855
+      },
+      {
+        "ruta": 333,
+        "tipo": "Laboral",
+        "registros": 1146,
+        "ascensos": 967,
+        "descensos": 902,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 80.583333333333,
+        "desviacion": 34.123994046667
+      },
+      {
+        "ruta": 335,
+        "tipo": "Fin de semana",
+        "registros": 366,
+        "ascensos": 217,
+        "descensos": 231,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 18.083333333333,
+        "desviacion": 6.894771844512
+      },
+      {
+        "ruta": 335,
+        "tipo": "Laboral",
+        "registros": 411,
+        "ascensos": 294,
+        "descensos": 278,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 24.5,
+        "desviacion": 7.728342171984
+      },
+      {
+        "ruta": 337,
+        "tipo": "Fin de semana",
+        "registros": 612,
+        "ascensos": 515,
+        "descensos": 527,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 42.916666666667,
+        "desviacion": 20.64178609843
+      },
+      {
+        "ruta": 337,
+        "tipo": "Laboral",
+        "registros": 1005,
+        "ascensos": 919,
+        "descensos": 858,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 76.583333333333,
+        "desviacion": 30.443564279838
+      },
+      {
+        "ruta": 339,
+        "tipo": "Fin de semana",
+        "registros": 79,
+        "ascensos": 63,
+        "descensos": 100,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 7.0,
+        "desviacion": 5.172040216394
+      },
+      {
+        "ruta": 339,
+        "tipo": "Laboral",
+        "registros": 169,
+        "ascensos": 144,
+        "descensos": 178,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 12.0,
+        "desviacion": 5.559594491426
+      },
+      {
+        "ruta": 345,
+        "tipo": "Fin de semana",
+        "registros": 166,
+        "ascensos": 85,
+        "descensos": 89,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 7.083333333333,
+        "desviacion": 4.252450274058
+      },
+      {
+        "ruta": 345,
+        "tipo": "Laboral",
+        "registros": 143,
+        "ascensos": 83,
+        "descensos": 74,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 7.545454545455,
+        "desviacion": 5.663278844691
+      },
+      {
+        "ruta": 350,
+        "tipo": "Fin de semana",
+        "registros": 521,
+        "ascensos": 454,
+        "descensos": 486,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 37.833333333333,
+        "desviacion": 12.503332889007
+      },
+      {
+        "ruta": 350,
+        "tipo": "Laboral",
+        "registros": 641,
+        "ascensos": 630,
+        "descensos": 635,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 52.5,
+        "desviacion": 16.401219466857
+      },
+      {
+        "ruta": 383,
+        "tipo": "Fin de semana",
+        "registros": 780,
+        "ascensos": 782,
+        "descensos": 817,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 65.166666666667,
+        "desviacion": 20.448753388691
+      },
+      {
+        "ruta": 383,
+        "tipo": "Laboral",
+        "registros": 785,
+        "ascensos": 742,
+        "descensos": 761,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 61.833333333333,
+        "desviacion": 16.038778764059
+      },
+      {
+        "ruta": 392,
+        "tipo": "Fin de semana",
+        "registros": 272,
+        "ascensos": 166,
+        "descensos": 170,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 13.833333333333,
+        "desviacion": 4.509249752823
+      },
+      {
+        "ruta": 392,
+        "tipo": "Laboral",
+        "registros": 289,
+        "ascensos": 247,
+        "descensos": 237,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 20.583333333333,
+        "desviacion": 12.616427482621
+      },
+      {
+        "ruta": 465,
+        "tipo": "Laboral",
+        "registros": 125,
+        "ascensos": 74,
+        "descensos": 67,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 7.4,
+        "desviacion": 4.351245032555
+      },
+      {
+        "ruta": 466,
+        "tipo": "Laboral",
+        "registros": 65,
+        "ascensos": 36,
+        "descensos": 43,
+        "fechas": 10,
+        "bloques": 10,
+        "media": 3.6,
+        "desviacion": 2.503331114069
+      },
+      {
+        "ruta": 490,
+        "tipo": "Laboral",
+        "registros": 14,
+        "ascensos": 13,
+        "descensos": 6,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 13.0,
+        "desviacion": null
+      },
+      {
+        "ruta": 491,
+        "tipo": "Fin de semana",
+        "registros": 13,
+        "ascensos": 13,
+        "descensos": 13,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 13.0,
+        "desviacion": null
+      },
+      {
+        "ruta": 550,
+        "tipo": "Fin de semana",
+        "registros": 189,
+        "ascensos": 456,
+        "descensos": 440,
+        "fechas": 4,
+        "bloques": 4,
+        "media": 114.0,
+        "desviacion": 60.48140210015
+      },
+      {
+        "ruta": 550,
+        "tipo": "Laboral",
+        "registros": 526,
+        "ascensos": 1011,
+        "descensos": 891,
+        "fechas": 11,
+        "bloques": 11,
+        "media": 91.909090909091,
+        "desviacion": 50.644752038991
+      },
+      {
+        "ruta": 640,
+        "tipo": "Fin de semana",
+        "registros": 3,
+        "ascensos": 1,
+        "descensos": 1,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 1.0,
+        "desviacion": null
+      },
+      {
+        "ruta": 640,
+        "tipo": "Laboral",
+        "registros": 106,
+        "ascensos": 65,
+        "descensos": 68,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 7.222222222222,
+        "desviacion": 5.068968775249
+      },
+      {
+        "ruta": 641,
+        "tipo": "Fin de semana",
+        "registros": 20,
+        "ascensos": 9,
+        "descensos": 12,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 4.5,
+        "desviacion": 4.949747468306
+      },
+      {
+        "ruta": 641,
+        "tipo": "Laboral",
+        "registros": 135,
+        "ascensos": 138,
+        "descensos": 122,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 15.333333333333,
+        "desviacion": 14.317821063276
+      },
+      {
+        "ruta": 642,
+        "tipo": "Fin de semana",
+        "registros": 10,
+        "ascensos": 9,
+        "descensos": 9,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 4.5,
+        "desviacion": 3.535533905933
+      },
+      {
+        "ruta": 642,
+        "tipo": "Laboral",
+        "registros": 177,
+        "ascensos": 257,
+        "descensos": 229,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 28.555555555556,
+        "desviacion": 32.129079939796
+      },
+      {
+        "ruta": 656,
+        "tipo": "Fin de semana",
+        "registros": 16,
+        "ascensos": 8,
+        "descensos": 7,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 4.0,
+        "desviacion": 1.414213562373
+      },
+      {
+        "ruta": 656,
+        "tipo": "Laboral",
+        "registros": 312,
+        "ascensos": 331,
+        "descensos": 286,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 36.777777777778,
+        "desviacion": 38.989670996874
+      },
+      {
+        "ruta": 661,
+        "tipo": "Fin de semana",
+        "registros": 10,
+        "ascensos": 8,
+        "descensos": 9,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 8.0,
+        "desviacion": null
+      },
+      {
+        "ruta": 661,
+        "tipo": "Laboral",
+        "registros": 228,
+        "ascensos": 218,
+        "descensos": 219,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 24.222222222222,
+        "desviacion": 16.414763002994
+      },
+      {
+        "ruta": 663,
+        "tipo": "Fin de semana",
+        "registros": 23,
+        "ascensos": 16,
+        "descensos": 19,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 8.0,
+        "desviacion": 4.242640687119
+      },
+      {
+        "ruta": 663,
+        "tipo": "Laboral",
+        "registros": 239,
+        "ascensos": 189,
+        "descensos": 161,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 21.0,
+        "desviacion": 14.044571905188
+      },
+      {
+        "ruta": 670,
+        "tipo": "Fin de semana",
+        "registros": 17,
+        "ascensos": 17,
+        "descensos": 20,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 8.5,
+        "desviacion": 2.12132034356
+      },
+      {
+        "ruta": 670,
+        "tipo": "Laboral",
+        "registros": 186,
+        "ascensos": 316,
+        "descensos": 277,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 35.111111111111,
+        "desviacion": 29.603396952227
+      },
+      {
+        "ruta": 671,
+        "tipo": "Fin de semana",
+        "registros": 11,
+        "ascensos": 1,
+        "descensos": 1,
+        "fechas": 2,
+        "bloques": 2,
+        "media": 0.5,
+        "desviacion": 0.707106781187
+      },
+      {
+        "ruta": 671,
+        "tipo": "Laboral",
+        "registros": 152,
+        "ascensos": 119,
+        "descensos": 119,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 13.222222222222,
+        "desviacion": 9.896688559536
+      },
+      {
+        "ruta": 672,
+        "tipo": "Fin de semana",
+        "registros": 3,
+        "ascensos": 0,
+        "descensos": 0,
+        "fechas": 1,
+        "bloques": 1,
+        "media": 0.0,
+        "desviacion": null
+      },
+      {
+        "ruta": 672,
+        "tipo": "Laboral",
+        "registros": 155,
+        "ascensos": 140,
+        "descensos": 125,
+        "fechas": 9,
+        "bloques": 9,
+        "media": 15.555555555556,
+        "desviacion": 13.538012327435
+      },
+      {
+        "ruta": 801,
+        "tipo": "Fin de semana",
+        "registros": 1496,
+        "ascensos": 2291,
+        "descensos": 2356,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 190.916666666667,
+        "desviacion": 56.720139654485
+      },
+      {
+        "ruta": 801,
+        "tipo": "Laboral",
+        "registros": 2201,
+        "ascensos": 3551,
+        "descensos": 3640,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 295.916666666667,
+        "desviacion": 83.253674047601
+      },
+      {
+        "ruta": 803,
+        "tipo": "Fin de semana",
+        "registros": 1352,
+        "ascensos": 2046,
+        "descensos": 2068,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 170.5,
+        "desviacion": 85.018179874018
+      },
+      {
+        "ruta": 803,
+        "tipo": "Laboral",
+        "registros": 1779,
+        "ascensos": 2163,
+        "descensos": 2168,
+        "fechas": 12,
+        "bloques": 12,
+        "media": 180.25,
+        "desviacion": 69.608156523108
+      },
+      {
+        "ruta": 935,
+        "tipo": "Laboral",
+        "registros": 53,
+        "ascensos": 62,
+        "descensos": 81,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 7.75,
+        "desviacion": 4.743416490253
+      },
+      {
+        "ruta": 980,
+        "tipo": "Laboral",
+        "registros": 33,
+        "ascensos": 54,
+        "descensos": 32,
+        "fechas": 7,
+        "bloques": 7,
+        "media": 7.714285714286,
+        "desviacion": 5.122313465427
+      },
+      {
+        "ruta": 982,
+        "tipo": "Laboral",
+        "registros": 109,
+        "ascensos": 125,
+        "descensos": 88,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 15.625,
+        "desviacion": 7.818247885556
+      },
+      {
+        "ruta": 985,
+        "tipo": "Laboral",
+        "registros": 127,
+        "ascensos": 210,
+        "descensos": 256,
+        "fechas": 8,
+        "bloques": 8,
+        "media": 26.25,
+        "desviacion": 17.612901115781
+      }
+    ]
+  },
+  "calidad": {
+    "columnas": [
+      {
+        "variable": "act_trip_start_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 10429
+      },
+      {
+        "variable": "actual_sequence",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 125
+      },
+      {
+        "variable": "apc_date_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 41085
+      },
+      {
+        "variable": "block_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 529
+      },
+      {
+        "variable": "booking_id",
+        "Nulos": 537,
+        "Faltantes (%)": 0.870791982876,
+        "Valores distintos": 6
+      },
+      {
+        "variable": "booking_num",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 7
+      },
+      {
+        "variable": "booking_start_date",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 540
+      },
+      {
+        "variable": "bs_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 2107
+      },
+      {
+        "variable": "close_date_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 41170
+      },
+      {
+        "variable": "current_route_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 68
+      },
+      {
+        "variable": "day_type_vs",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 4
+      },
+      {
+        "variable": "direction_code_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 9
+      },
+      {
+        "variable": "dwell_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 1861
+      },
+      {
+        "variable": "ext_trip_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 7018
+      },
+      {
+        "variable": "garage_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 4
+      },
+      {
+        "variable": "headsign_route",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 68
+      },
+      {
+        "variable": "import_error",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 9
+      },
+      {
+        "variable": "import_trip_error",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 7
+      },
+      {
+        "variable": "insert_date_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 5639
+      },
+      {
+        "variable": "max_load",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 63
+      },
+      {
+        "variable": "non_rev_distance",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 5
+      },
+      {
+        "variable": "non_rev_seconds",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 27
+      },
+      {
+        "variable": "num_sat",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 13
+      },
+      {
+        "variable": "offs",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 37
+      },
+      {
+        "variable": "ons",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 46
+      },
+      {
+        "variable": "open_date_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 41631
+      },
+      {
+        "variable": "operator_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 881
+      },
+      {
+        "variable": "position_source",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 3
+      },
+      {
+        "variable": "quality_indicator",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 5
+      },
+      {
+        "variable": "raw_max_load",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 63
+      },
+      {
+        "variable": "raw_off",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 37
+      },
+      {
+        "variable": "raw_on",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 46
+      },
+      {
+        "variable": "rev_distance",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 14196
+      },
+      {
+        "variable": "rev_seconds",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 2235
+      },
+      {
+        "variable": "route_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 77
+      },
+      {
+        "variable": "run_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 1008
+      },
+      {
+        "variable": "sched_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 34226
+      },
+      {
+        "variable": "seg_arr_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 10602
+      },
+      {
+        "variable": "seg_dep_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 10662
+      },
+      {
+        "variable": "start_trip_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 1736
+      },
+      {
+        "variable": "time_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 6
+      },
+      {
+        "variable": "tp_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 363
+      },
+      {
+        "variable": "transit_date_time",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 41
+      },
+      {
+        "variable": "variation",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 160
+      },
+      {
+        "variable": "veh_lat",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 29192
+      },
+      {
+        "variable": "veh_long",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 13129
+      },
+      {
+        "variable": "vehicle_id",
+        "Nulos": 0,
+        "Faltantes (%)": 0.0,
+        "Valores distintos": 427
+      }
+    ],
+    "duplicados": 0,
+    "constantes": [],
+    "pares_redundantes": [
+      [
+        "max_load",
+        "raw_max_load"
+      ],
+      [
+        "offs",
+        "raw_off"
+      ],
+      [
+        "ons",
+        "raw_on"
+      ]
+    ],
+    "pares_apc_filas_distintas": {
+      "ons / raw_on": 0,
+      "offs / raw_off": 0,
+      "max_load / raw_max_load": 0
+    },
+    "identificadores": {
+      "route_id fuera de 1–65535": 538,
+      "vehicle_id fuera de 1–65535": 0,
+      "block_id fuera de 1–999999": 538,
+      "current_route_id fuera del rango de referencia 1–65535": 1758,
+      "route_id distinto de current_route_id": 4503,
+      "current_route_id distinto de headsign_route": 45,
+      "run_id igual a cero": 537,
+      "operator_id igual a cero": 538,
+      "tp_id igual a cero": 41893
+    },
+    "coordenadas": {
+      "Algún componente en cero": 166,
+      "Fuera de límites físicos": 0,
+      "Válida globalmente y fuera de la caja regional": 0
+    },
+    "negativos": {
+      "dwell_time": 0,
+      "max_load": 0,
+      "non_rev_distance": 0,
+      "non_rev_seconds": 0,
+      "num_sat": 0,
+      "offs": 0,
+      "ons": 0,
+      "raw_max_load": 0,
+      "raw_off": 0,
+      "raw_on": 0,
+      "rev_distance": 0,
+      "rev_seconds": 0
+    },
+    "inconsistencias_temporales": {
+      "Fecha de servicio fuera del día APC o su víspera": 32,
+      "Cierre anterior a apertura": 0,
+      "Inicio real posterior a cierre": 0,
+      "Inserción anterior al cierre": 0,
+      "Segmento programado con salida anterior a llegada": 0,
+      "Intervalo de puertas distinto de dwell_time": 0
+    },
+    "desfase_apc_servicio_dias": {
+      "0": 61495,
+      "1": 141,
+      "2": 11,
+      "3": 18,
+      "8": 3
+    },
+    "marcas_no_interpretadas": {
+      "act_trip_start_time": 0,
+      "apc_date_time": 0,
+      "booking_start_date": 0,
+      "close_date_time": 0,
+      "insert_date_time": 0,
+      "open_date_time": 0,
+      "sched_time": 0,
+      "seg_arr_time": 0,
+      "seg_dep_time": 0,
+      "start_trip_time": 0,
+      "transit_date_time": 0
+    }
+  },
+  "estadisticas": [
+    {
+      "variable": "dwell_time",
+      "Media": 145.161574884867,
+      "Mediana": 15.0,
+      "Desviación": 395.562698541704,
+      "Varianza": 156469.84847759496,
+      "Mínimo": 0.0,
+      "Máximo": 13504.0,
+      "Asimetría": 6.876912527306,
+      "Q1": 9.0,
+      "Q2": 15.0,
+      "Q3": 42.0,
+      "P95": 960.649999999994,
+      "P99": 1674.0,
+      "IQR": 33.0,
+      "Límite inferior": -40.5,
+      "Límite superior": 91.5,
+      "Atípicos IQR": 11315
+    },
+    {
+      "variable": "max_load",
+      "Media": 5.707579295583,
+      "Mediana": 4.0,
+      "Desviación": 5.731012121268,
+      "Varianza": 32.844499934118,
+      "Mínimo": 0.0,
+      "Máximo": 64.0,
+      "Asimetría": 1.851068051338,
+      "Q1": 1.0,
+      "Q2": 4.0,
+      "Q3": 8.0,
+      "P95": 17.0,
+      "P99": 25.0,
+      "IQR": 7.0,
+      "Límite inferior": -9.5,
+      "Límite superior": 18.5,
+      "Atípicos IQR": 2117
+    },
+    {
+      "variable": "non_rev_distance",
+      "Media": 0.00325019999,
+      "Mediana": 0.0,
+      "Desviación": 0.569485493794,
+      "Varianza": 0.324313727642,
+      "Mínimo": 0.0,
+      "Máximo": 100.0,
+      "Asimetría": 175.59046158583,
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "P95": 0.0,
+      "P99": 0.0,
+      "IQR": 0.0,
+      "Límite inferior": 0.0,
+      "Límite superior": 0.0,
+      "Atípicos IQR": 5
+    },
+    {
+      "variable": "non_rev_seconds",
+      "Media": 8043.018940131024,
+      "Mediana": 0.0,
+      "Desviación": 1996293.8808085388,
+      "Varianza": 3985189258553.616,
+      "Mínimo": 0.0,
+      "Máximo": 495740475.0,
+      "Asimetría": 248.330369325065,
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "P95": 0.0,
+      "P99": 0.0,
+      "IQR": 0.0,
+      "Límite inferior": 0.0,
+      "Límite superior": 0.0,
+      "Atípicos IQR": 26
+    },
+    {
+      "variable": "num_sat",
+      "Media": 7.437131089058,
+      "Mediana": 8.0,
+      "Desviación": 1.973009607968,
+      "Varianza": 3.892766913135,
+      "Mínimo": 0.0,
+      "Máximo": 12.0,
+      "Asimetría": -0.631226369921,
+      "Q1": 6.0,
+      "Q2": 8.0,
+      "Q3": 9.0,
+      "P95": 10.0,
+      "P99": 11.0,
+      "IQR": 3.0,
+      "Límite inferior": 1.5,
+      "Límite superior": 13.5,
+      "Atípicos IQR": 496
+    },
+    {
+      "variable": "offs",
+      "Media": 1.082263086204,
+      "Mediana": 1.0,
+      "Desviación": 1.800092787033,
+      "Varianza": 3.24033404193,
+      "Mínimo": 0.0,
+      "Máximo": 42.0,
+      "Asimetría": 4.960141154358,
+      "Q1": 0.0,
+      "Q2": 1.0,
+      "Q3": 1.0,
+      "P95": 4.0,
+      "P99": 8.0,
+      "IQR": 1.0,
+      "Límite inferior": -1.5,
+      "Límite superior": 2.5,
+      "Atípicos IQR": 7265
+    },
+    {
+      "variable": "ons",
+      "Media": 1.090954790167,
+      "Mediana": 1.0,
+      "Desviación": 1.990274383574,
+      "Varianza": 3.961192121912,
+      "Mínimo": 0.0,
+      "Máximo": 68.0,
+      "Asimetría": 6.625499358925,
+      "Q1": 0.0,
+      "Q2": 1.0,
+      "Q3": 1.0,
+      "P95": 4.0,
+      "P99": 9.0,
+      "IQR": 1.0,
+      "Límite inferior": -1.5,
+      "Límite superior": 2.5,
+      "Atípicos IQR": 7355
+    },
+    {
+      "variable": "rev_distance",
+      "Media": 0.789697863673,
+      "Mediana": 0.473848,
+      "Desviación": 1.122087952642,
+      "Varianza": 1.259081373463,
+      "Mínimo": 0.0,
+      "Máximo": 24.005144,
+      "Asimetría": 5.188685629466,
+      "Q1": 0.179274,
+      "Q2": 0.473848,
+      "Q3": 0.981699,
+      "P95": 2.67610005,
+      "P99": 5.11121452,
+      "IQR": 0.802425,
+      "Límite inferior": -1.0243635,
+      "Límite superior": 2.1853365,
+      "Atípicos IQR": 4712
+    },
+    {
+      "variable": "rev_seconds",
+      "Media": 254.115165077512,
+      "Mediana": 143.0,
+      "Desviación": 490.331710056636,
+      "Varianza": 240425.1858870647,
+      "Mínimo": 0.0,
+      "Máximo": 65288.0,
+      "Asimetría": 51.848349757011,
+      "Q1": 60.0,
+      "Q2": 143.0,
+      "Q3": 284.0,
+      "P95": 973.0,
+      "P99": 1873.0,
+      "IQR": 224.0,
+      "Límite inferior": -276.0,
+      "Límite superior": 620.0,
+      "Atípicos IQR": 5631
+    },
+    {
+      "variable": "veh_lat",
+      "Media": 30.202228382451,
+      "Mediana": 30.274723,
+      "Desviación": 1.570565761874,
+      "Varianza": 2.46667681237,
+      "Mínimo": 0.0,
+      "Máximo": 30.94042,
+      "Asimetría": -19.142870559379,
+      "Q1": 30.233325,
+      "Q2": 30.274723,
+      "Q3": 30.32671125,
+      "P95": 30.4055616,
+      "P99": 30.47261454,
+      "IQR": 0.09338625,
+      "Límite inferior": 30.093245625,
+      "Límite superior": 30.466790625,
+      "Atípicos IQR": 887
+    },
+    {
+      "variable": "veh_long",
+      "Media": -97.469532203266,
+      "Mediana": -97.73236,
+      "Desviación": 5.064008226374,
+      "Varianza": 25.644179316785,
+      "Mínimo": -97.922317,
+      "Máximo": 0.0,
+      "Asimetría": 19.195057515635,
+      "Q1": -97.750617,
+      "Q2": -97.73236,
+      "Q3": -97.706947,
+      "P95": -97.669097,
+      "P99": -97.63106236,
+      "IQR": 0.04367,
+      "Límite inferior": -97.816122,
+      "Límite superior": -97.641442,
+      "Atípicos IQR": 1985
+    }
+  ],
+  "correlacion_con_ons": [
+    {
+      "variable": "dwell_time",
+      "Pearson": 0.280087193465,
+      "Spearman": 0.39796287311
+    },
+    {
+      "variable": "max_load",
+      "Pearson": 0.311609103833,
+      "Spearman": 0.361035486825
+    },
+    {
+      "variable": "non_rev_distance",
+      "Pearson": 0.006892432781,
+      "Spearman": 0.003856340351
+    },
+    {
+      "variable": "non_rev_seconds",
+      "Pearson": 0.005885500467,
+      "Spearman": 0.016563895347
+    },
+    {
+      "variable": "num_sat",
+      "Pearson": -0.011743958349,
+      "Spearman": -0.004157545655
+    },
+    {
+      "variable": "offs",
+      "Pearson": 0.085014837274,
+      "Spearman": -0.244426431751
+    },
+    {
+      "variable": "rev_distance",
+      "Pearson": 0.107516453127,
+      "Spearman": 0.232202873636
+    },
+    {
+      "variable": "rev_seconds",
+      "Pearson": 0.251492266182,
+      "Spearman": 0.329990949582
+    },
+    {
+      "variable": "veh_lat",
+      "Pearson": -0.001933663638,
+      "Spearman": -2.9150336e-05
+    },
+    {
+      "variable": "veh_long",
+      "Pearson": 0.002532796339,
+      "Spearman": 0.00238654968
+    }
+  ]
+}
