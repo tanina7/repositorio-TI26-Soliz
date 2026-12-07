@@ -82,5 +82,9 @@ Desde la raíz del proyecto, instala las dependencias y abre Streamlit:
 
 Abre `http://127.0.0.1:8501` o la URL local de la terminal. Con el entorno activado también puedes usar `python -m streamlit run app.py`. [Informe del dashboard](docs/desarrollo/08_informe_dashboard.md) · [Guía de demostración](docs/desarrollo/guia_demostracion_dashboard.md)
 
-La validación integral de la Fase 9 queda pendiente de autorización.
+En Windows también puedes abrir [iniciar_dashboard.bat](iniciar_dashboard.bat) con doble clic. El acceso directo busca Streamlit en `.venv` y abre el servidor en localhost. Para detenerlo, pulsa **Ctrl+C** en la terminal que inició Streamlit. Para volver a abrirlo, ejecuta el mismo comando o inicia el archivo de nuevo.
+
+Fase 9. Validación técnica y ajustes para la exposición completados. Consulta la [matriz LI22](docs/desarrollo/09_matriz_cumplimiento.md), el [informe de validación](docs/desarrollo/09_informe_validacion.md), el [inventario de evidencias](docs/desarrollo/inventario_evidencias_finales.md) y la [estructura del informe final](docs/desarrollo/estructura_informe_final.md).
+
+La redacción y maquetación de los documentos finales queda pendiente de autorización.
 

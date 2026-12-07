@@ -18,6 +18,17 @@ La sección 7 de la guía docente pide presentar el problema, justificar el data
 
 ## Demostraciones sin conexión
 
+### Recorrido breve con el dashboard
+
+1. En **Inicio**, abrir el modo exposición y mostrar los eventos y ascensos originales frente a los admitidos.
+2. En **Dataset**, abrir **Preprocesamiento**, mostrar el balance y explicar la exclusión de códigos de ruta no admisibles.
+3. En **Predicción**, elegir ruta **300**, **07:00**, **miércoles** y **diciembre**. Pulsar **Estimar demanda**. Señalar los avisos de soporte. En la sección histórica, mostrar que la media ruta–hora ganó en diciembre.
+4. En **Clustering**, consultar **ruta 17** con **cinco vecinos**. En **Explorar corte**, partir de **4,8804** y mover el control. Distinguir las pertenencias exploratorias de las definitivas.
+5. En **Bandits**, abrir **Simulación interactiva**. Elegir **UCB**, **coeficiente 30**, **semilla 42**, **12 rondas**, **flota 2**, capacidad **30**, costo **8**, beneficio **0,5**, penalización por faltante **0,5** y por ociosidad **0,2**. Iniciar y avanzar una ronda. Los resultados de diciembre permanecen en la pestaña experimental.
+6. En **Comparación**, mostrar por qué las escalas son distintas. Cerrar con la cobertura histórica limitada y los costos simulados.
+
+[Capturas e inventario](inventario_evidencias_finales.md)
+
 1. Cargar `decision_tree_pipeline.joblib` desde la raíz con `joblib.load` y llamar a `estimar_ascensos(modelo, 300, 7, 2, 12)`. Explicar el aviso por combinación escasa y los datos disponibles.
 2. Llamar a `consultar_ruta(Path("."), 17)` y a `explorar_corte(Path("."), 4.88041387744557)`. Comparar su perfil y el dendrograma, aclarando que un corte nuevo es exploratorio.
 3. Crear `sesion = demostracion(Path("."), estrategia="ucb", semilla=42, rondas=12)` y ejecutar `next(sesion)` varias veces. Mostrar el brazo, la recompensa y la estimación actualizada. Indicar que se usan escenarios de calibración.
