@@ -121,3 +121,82 @@ class EntornoBandit:
         self.ronda += 1
         terminado = self.ronda == len(self._demanda)
         return {"ronda": self.ronda, "n_acciones": len(self.acciones)}, auditoria["recompensa"], terminado, auditoria
+
+class Agente:
+    """La decisión usa el conteo, las medias y su generador aleatorio privado."""
+
+    def __init__(self, estrategia, parametro, n_acciones, semilla):
+        if estrategia not in ("epsilon", "ucb", "aleatoria"):
+            raise ValueError("Estrategia desconocida.")
+        if not np.isfinite(parametro) or parametro < 0 or (estrategia == "epsilon" and parametro > 1):
+            raise ValueError("Parámetro de exploración inválido.")
+        self.estrategia = estrategia
+        self.parametro = parametro
+        self.rng = np.random.default_rng(semilla)
+        self.n = np.zeros(n_acciones, dtype=int)
+        self.q = np.zeros(n_acciones)
+
+    def mejor(self):
+        exploradas = np.flatnonzero(self.n)
+        if not len(exploradas):
+            raise RuntimeError("Todavía no se ha observado ningún brazo.")
+        return int(exploradas[np.argmax(self.q[exploradas])])
+
+    def elegir(self):
+        if self.estrategia == "aleatoria" or (self.estrategia == "epsilon" and self.rng.random() < self.parametro):
+            return int(self.rng.integers(len(self.q)))
+        pendientes = np.flatnonzero(self.n == 0)
+        if self.estrategia == "ucb" and len(pendientes):
+            return int(self.rng.choice(pendientes))
+        indices = self.q
+        if self.estrategia == "ucb":
+            indices = self.q + self.parametro * np.sqrt(np.log(self.n.sum() + 1) / self.n)
+        return int(self.rng.choice(np.flatnonzero(indices == indices.max())))
+
+    def actualizar(self, accion, recompensa):
+        self.n[accion] += 1
+        self.q[accion] += (recompensa - self.q[accion]) / self.n[accion]
+
+
+def tabla_consecuencias(panel, base, config):
+    """Referencia externa de evaluación, nunca disponible para elegir durante el ajuste."""
+    acciones = alternativas(panel.shape[1], config.flota)
+    return [[consecuencias(demanda, base, a, config) for a in acciones] for demanda in np.asarray(panel)]
+
+
+def episodios(panel, base, config, estrategia, parametro, semilla, rondas=240):
+    """Generador de pasos para el cuaderno y la demostración."""
+    rng_escenarios = np.random.default_rng(np.random.SeedSequence([semilla, 0]))
+    indices = rng_escenarios.integers(len(panel), size=rondas)
+    entorno = EntornoBandit(np.asarray(panel)[indices], base, config)
+    obs = entorno.reset()
+    agente = Agente(estrategia, parametro, obs["n_acciones"], np.random.SeedSequence([semilla, 1]))
+    for indice in indices:
+        accion = agente.elegir()
+        obs, recompensa, terminado, auditoria = entorno.step(accion)
+        agente.actualizar(accion, recompensa)
+        yield {"ronda": obs["ronda"], "escenario": int(indice), "accion": accion,
+               "terminado": terminado, **auditoria, "q": agente.q.copy(), "n": agente.n.copy(),
+               "recomendada": agente.mejor()}
+
+
+def consulta_politica(raiz):
+    """Leer la política persistida, sin aprendizaje ni acceso a diciembre."""
+    return json.loads((Path(raiz) / "outputs/models/bandit_policy.json").read_text(encoding="utf-8"))
+
+
+def demostracion(raiz, estrategia="epsilon", parametro=None, config=None, semilla=42, rondas=20):
+    politica = consulta_politica(raiz)
+    principal = Configuracion(**politica["entorno"])
+    config = principal if config is None else config
+    if parametro is None:
+        if config != principal and estrategia != "aleatoria":
+            raise ValueError("Indica un parámetro de exploración para los nuevos supuestos.")
+        parametro = politica["hiperparametros"].get(estrategia, 0)
+    if isinstance(rondas, bool) or not isinstance(rondas, Integral) or rondas < 1:
+        raise ValueError("Rondas debe ser un entero positivo.")
+    panel = escenarios(leer_bandit(raiz, "calibration"), politica["rutas"])
+    acciones = alternativas(panel.shape[1], config.flota)
+    for paso in episodios(panel, politica["capacidad_base"], config, estrategia, parametro, semilla, rondas):
+        yield paso | {"asignacion": dict(zip(politica["rutas"], acciones[paso["accion"]].tolist())),
+                      "asignacion_recomendada": dict(zip(politica["rutas"], acciones[paso["recomendada"]].tolist()))}
