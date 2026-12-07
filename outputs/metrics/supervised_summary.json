@@ -1,0 +1,511 @@
+{
+  "predictores": [
+    "ruta",
+    "hora",
+    "dia_semana",
+    "mes",
+    "fin_semana"
+  ],
+  "objetivo": "passenger_demand",
+  "parametros_seleccionados": {
+    "max_depth": null,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "ccp_alpha": 0.0
+  },
+  "semilla": 42,
+  "criterio": "squared_error",
+  "soporte_ruta_hora": 2,
+  "sha256_original": "d33b7eaf505424ace66fa9c5571cbbc9fbe51635abcc70f3641c8ed24ff7ef18",
+  "particiones": {
+    "train": {
+      "filas": 828,
+      "fechas": [
+        "2021-07-02",
+        "2021-07-11",
+        "2021-07-26",
+        "2021-07-31",
+        "2021-08-03",
+        "2021-08-17",
+        "2021-08-21",
+        "2021-08-22",
+        "2021-09-05",
+        "2021-09-14",
+        "2021-09-16",
+        "2021-09-26",
+        "2021-10-02",
+        "2021-10-09",
+        "2021-10-14",
+        "2021-10-15",
+        "2021-11-08"
+      ],
+      "rutas": 67,
+      "horas": [
+        7,
+        11,
+        17,
+        21
+      ]
+    },
+    "validation": {
+      "filas": 143,
+      "fechas": [
+        "2021-11-18",
+        "2021-11-21",
+        "2021-11-28"
+      ],
+      "rutas": 63,
+      "horas": [
+        11,
+        17,
+        21
+      ]
+    },
+    "ajuste_final": {
+      "filas": 971,
+      "fechas": [
+        "2021-07-02",
+        "2021-07-11",
+        "2021-07-26",
+        "2021-07-31",
+        "2021-08-03",
+        "2021-08-17",
+        "2021-08-21",
+        "2021-08-22",
+        "2021-09-05",
+        "2021-09-14",
+        "2021-09-16",
+        "2021-09-26",
+        "2021-10-02",
+        "2021-10-09",
+        "2021-10-14",
+        "2021-10-15",
+        "2021-11-08",
+        "2021-11-18",
+        "2021-11-21",
+        "2021-11-28"
+      ],
+      "rutas": 67,
+      "horas": [
+        7,
+        11,
+        17,
+        21
+      ]
+    },
+    "test": {
+      "filas": 182,
+      "fechas": [
+        "2021-12-05",
+        "2021-12-19",
+        "2021-12-22",
+        "2021-12-28"
+      ],
+      "rutas": 56,
+      "horas": [
+        7,
+        11,
+        17,
+        21
+      ]
+    }
+  },
+  "metricas": [
+    {
+      "conjunto": "entrenamiento",
+      "modelo": "media_global",
+      "MAE": 51.85867814884829,
+      "MSE": 5435.192764125184,
+      "RMSE": 73.72375983443318,
+      "R2": 0.0
+    },
+    {
+      "conjunto": "entrenamiento",
+      "modelo": "media_ruta",
+      "MAE": 17.766625986143247,
+      "MSE": 1039.365863247473,
+      "RMSE": 32.239197621024516,
+      "R2": 0.8087711129386663
+    },
+    {
+      "conjunto": "entrenamiento",
+      "modelo": "media_ruta_hora",
+      "MAE": 10.323389694041868,
+      "MSE": 327.6252907496869,
+      "RMSE": 18.10042239147161,
+      "R2": 0.9397214956363338
+    },
+    {
+      "conjunto": "entrenamiento",
+      "modelo": "arbol_inicial",
+      "MAE": 0.0,
+      "MSE": 0.0,
+      "RMSE": 0.0,
+      "R2": 1.0
+    },
+    {
+      "conjunto": "validacion",
+      "modelo": "media_global",
+      "MAE": 52.990625316712276,
+      "MSE": 6979.7393327634345,
+      "RMSE": 83.54483426737667,
+      "R2": -0.0004565960659150825
+    },
+    {
+      "conjunto": "validacion",
+      "modelo": "media_ruta",
+      "MAE": 30.865942064471476,
+      "MSE": 2786.4383941823357,
+      "RMSE": 52.78672554897051,
+      "R2": 0.6005996014915191
+    },
+    {
+      "conjunto": "validacion",
+      "modelo": "media_ruta_hora",
+      "MAE": 23.589035964035965,
+      "MSE": 1990.0942099137635,
+      "RMSE": 44.6104719759135,
+      "R2": 0.7147453817143443
+    },
+    {
+      "conjunto": "validacion",
+      "modelo": "arbol_inicial",
+      "MAE": 23.993006993006993,
+      "MSE": 1946.4965034965035,
+      "RMSE": 44.119117211210195,
+      "R2": 0.7209945567736118
+    },
+    {
+      "conjunto": "entrenamiento",
+      "modelo": "arbol_seleccionado",
+      "MAE": 5.692834138486312,
+      "MSE": 110.34057971014492,
+      "RMSE": 10.504312433955157,
+      "R2": 0.979698865431518
+    },
+    {
+      "conjunto": "validacion",
+      "modelo": "arbol_seleccionado",
+      "MAE": 23.12937062937063,
+      "MSE": 1707.493104118104,
+      "RMSE": 41.32182358171168,
+      "R2": 0.7552526452193913
+    },
+    {
+      "conjunto": "prueba",
+      "modelo": "media_global",
+      "MAE": 49.481388848021176,
+      "MSE": 4607.794054096333,
+      "RMSE": 67.88073404211487,
+      "R2": -0.012021025037427302
+    },
+    {
+      "conjunto": "prueba",
+      "modelo": "media_ruta",
+      "MAE": 20.265544134166984,
+      "MSE": 1334.2382604561049,
+      "RMSE": 36.52722629020858,
+      "R2": 0.7069580028667853
+    },
+    {
+      "conjunto": "prueba",
+      "modelo": "media_ruta_hora",
+      "MAE": 16.151530612244898,
+      "MSE": 770.4781940239466,
+      "RMSE": 27.75748897187832,
+      "R2": 0.8307779986408224
+    },
+    {
+      "conjunto": "prueba",
+      "modelo": "arbol_final",
+      "MAE": 17.132326007326007,
+      "MSE": 1204.4449404761904,
+      "RMSE": 34.70511403923333,
+      "R2": 0.7354648256950128
+    }
+  ],
+  "mejoras_pct": {
+    "media_global": {
+      "MAE": 65.37622244204418,
+      "RMSE": 48.873396068903105
+    },
+    "media_ruta": {
+      "MAE": 15.460814208084761,
+      "RMSE": 4.98836740709131
+    },
+    "media_ruta_hora": {
+      "MAE": -6.072460986066197,
+      "RMSE": -25.029731883866702
+    }
+  },
+  "arbol_inicial": {
+    "profundidad": 67,
+    "nodos": 1573,
+    "hojas": 787
+  },
+  "arbol_final": {
+    "profundidad": 66,
+    "nodos": 803,
+    "hojas": 402
+  },
+  "seleccion": {
+    "parametros": {
+      "max_depth": null,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0
+    },
+    "espacio": {
+      "max_depth": [
+        3,
+        5,
+        7,
+        10,
+        15,
+        null
+      ],
+      "min_samples_split": [
+        2,
+        5,
+        10,
+        20
+      ],
+      "min_samples_leaf": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "ccp_alpha": [
+        0.0,
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "orden": [
+      "validation_MAE",
+      "validation_RMSE",
+      "profundidad",
+      "hojas",
+      "nodos"
+    ],
+    "candidatos": 240,
+    "resultados_seleccionados": {
+      "max_depth": null,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0,
+      "profundidad": 66,
+      "nodos": 691,
+      "hojas": 346,
+      "train_MAE": 5.692834138486312,
+      "train_MSE": 110.34057971014492,
+      "train_RMSE": 10.504312433955157,
+      "train_R2": 0.979698865431518,
+      "validation_MAE": 23.12937062937063,
+      "validation_MSE": 1707.493104118104,
+      "validation_RMSE": 41.32182358171168,
+      "validation_R2": 0.7552526452193913
+    },
+    "diagnostico_expansivo_train": [
+      {
+        "fechas_ajuste": 8,
+        "fechas_evaluadas": 3,
+        "primera_evaluada": "2021-09-05",
+        "ultima_evaluada": "2021-09-16",
+        "MAE": 14.006711409395972,
+        "MSE": 544.3062080536913,
+        "RMSE": 23.330370936907354,
+        "R2": 0.8950612325356164
+      },
+      {
+        "fechas_ajuste": 11,
+        "fechas_evaluadas": 3,
+        "primera_evaluada": "2021-09-26",
+        "ultima_evaluada": "2021-10-09",
+        "MAE": 21.40131578947369,
+        "MSE": 1669.9488913255361,
+        "RMSE": 40.86500815276483,
+        "R2": 0.7066728611264113
+      },
+      {
+        "fechas_ajuste": 14,
+        "fechas_evaluadas": 3,
+        "primera_evaluada": "2021-10-14",
+        "ultima_evaluada": "2021-11-08",
+        "MAE": 15.730525362318842,
+        "MSE": 813.9267436594204,
+        "RMSE": 28.529401389784194,
+        "R2": 0.8684665706156092
+      }
+    ],
+    "fechas_ajuste_busqueda": [
+      "2021-07-02",
+      "2021-07-11",
+      "2021-07-26",
+      "2021-07-31",
+      "2021-08-03",
+      "2021-08-17",
+      "2021-08-21",
+      "2021-08-22",
+      "2021-09-05",
+      "2021-09-14",
+      "2021-09-16",
+      "2021-09-26",
+      "2021-10-02",
+      "2021-10-09",
+      "2021-10-14",
+      "2021-10-15",
+      "2021-11-08"
+    ],
+    "fechas_validacion_busqueda": [
+      "2021-11-18",
+      "2021-11-21",
+      "2021-11-28"
+    ]
+  },
+  "importancias": {
+    "ruta": {
+      "impureza": 0.7951007960394172,
+      "permutacion_aumento_MAE": 52.445169413919416,
+      "permutacion_desviacion": 2.8667329231118197
+    },
+    "hora": {
+      "impureza": 0.12945549071290513,
+      "permutacion_aumento_MAE": 6.589629120879121,
+      "permutacion_desviacion": 1.8988993902306126
+    },
+    "dia_semana": {
+      "impureza": 0.028850634990561397,
+      "permutacion_aumento_MAE": 0.5862866300366297,
+      "permutacion_desviacion": 0.7642202625451988
+    },
+    "mes": {
+      "impureza": 0.011072919568268898,
+      "permutacion_aumento_MAE": 0.0,
+      "permutacion_desviacion": 0.0
+    },
+    "fin_semana": {
+      "impureza": 0.0355201586888473,
+      "permutacion_aumento_MAE": 0.4604853479853478,
+      "permutacion_desviacion": 0.7437655579765654
+    }
+  },
+  "umbrales_nivel_ajuste": [
+    11.0,
+    69.0
+  ],
+  "ejemplos_test": [
+    {
+      "entrada": {
+        "ruta": 111,
+        "hora": 17,
+        "dia_semana": 2,
+        "mes": 12
+      },
+      "fecha": "2021-12-22",
+      "real": 0,
+      "hoja": 234,
+      "decisiones": [
+        "categorias__ruta_300: 0 <= 0.5",
+        "categorias__ruta_801: 0 <= 0.5",
+        "categorias__ruta_7: 0 <= 0.5",
+        "categorias__ruta_10: 0 <= 0.5",
+        "categorias__ruta_803: 0 <= 0.5",
+        "categorias__ruta_20: 0 <= 0.5",
+        "categorias__ruta_1: 0 <= 0.5",
+        "categorias__ruta_325: 0 <= 0.5",
+        "categorias__ruta_3: 0 <= 0.5",
+        "categorias__ruta_550: 0 <= 0.5",
+        "categorias__ruta_311: 0 <= 0.5",
+        "categorias__ruta_333: 0 <= 0.5",
+        "categorias__ruta_383: 0 <= 0.5",
+        "categorias__ruta_337: 0 <= 0.5",
+        "categorias__ruta_4: 0 <= 0.5",
+        "categorias__ruta_17: 0 <= 0.5",
+        "categorias__ruta_324: 0 <= 0.5",
+        "categorias__ruta_350: 0 <= 0.5",
+        "categorias__ruta_310: 0 <= 0.5",
+        "categorias__dia_semana_3: 0 <= 0.5",
+        "categorias__ruta_318: 0 <= 0.5",
+        "categorias__ruta_2: 0 <= 0.5",
+        "categorias__ruta_18: 0 <= 0.5",
+        "categorias__ruta_315: 0 <= 0.5",
+        "categorias__ruta_30: 0 <= 0.5",
+        "categorias__ruta_19: 0 <= 0.5",
+        "categorias__ruta_6: 0 <= 0.5",
+        "categorias__ruta_335: 0 <= 0.5",
+        "categorias__ruta_985: 0 <= 0.5",
+        "categorias__ruta_271: 0 <= 0.5",
+        "categorias__ruta_5: 0 <= 0.5",
+        "categorias__ruta_323: 0 <= 0.5",
+        "calendario__mes: 12 > 8.5",
+        "categorias__ruta_670: 0 <= 0.5",
+        "categorias__ruta_656: 0 <= 0.5",
+        "categorias__ruta_201: 0 <= 0.5",
+        "categorias__ruta_661: 0 <= 0.5",
+        "categorias__ruta_982: 0 <= 0.5",
+        "categorias__ruta_392: 0 <= 0.5",
+        "categorias__ruta_642: 0 <= 0.5",
+        "categorias__ruta_243: 0 <= 0.5",
+        "categorias__ruta_228: 0 <= 0.5",
+        "categorias__ruta_663: 0 <= 0.5",
+        "categorias__ruta_111: 1 > 0.5"
+      ],
+      "ascensos_estimados": 0.0,
+      "fin_semana": 0,
+      "bloques_historicos": 0,
+      "avisos": [
+        "Día de la semana ausente del ajuste. Su codificación queda en cero.",
+        "Mes ausente del ajuste. El árbol reutiliza las regiones aprendidas.",
+        "Soporte histórico bajo: 0 bloques con esa combinación."
+      ],
+      "alcance": "Bloque de una hora en el contexto de la muestra de 2021."
+    },
+    {
+      "entrada": {
+        "ruta": 300,
+        "hora": 7,
+        "dia_semana": 1,
+        "mes": 12
+      },
+      "fecha": "2021-12-28",
+      "real": 171,
+      "hoja": 798,
+      "decisiones": [
+        "categorias__ruta_300: 1 > 0.5",
+        "calendario__hora: 7 <= 19",
+        "categorias__dia_semana_6: 0 <= 0.5",
+        "categorias__dia_semana_1: 1 > 0.5"
+      ],
+      "ascensos_estimados": 390.5,
+      "fin_semana": 0,
+      "bloques_historicos": 0,
+      "avisos": [
+        "Mes ausente del ajuste. El árbol reutiliza las regiones aprendidas.",
+        "Soporte histórico bajo: 0 bloques con esa combinación."
+      ],
+      "alcance": "Bloque de una hora en el contexto de la muestra de 2021."
+    }
+  ],
+  "versiones": {
+    "Python": "3.13.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "scipy": "1.18.1",
+    "notebook": "7.6.5",
+    "ipykernel": "7.4.0"
+  },
+  "limitaciones": [
+    "24 fechas y solo un horario por fecha",
+    "Validación de 3 fechas sin bloques de las 07:00",
+    "Diciembre y miércoles ausentes del ajuste",
+    "Códigos de ruta provisionales",
+    "Demanda observada de 2021 con completitud desconocida."
+  ]
+}
