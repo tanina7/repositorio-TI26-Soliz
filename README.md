@@ -67,5 +67,9 @@ Fase 6. Multi-Armed Bandits completado. El simulador asigna vehículos adicional
 
 [Cuaderno de Bandits](notebooks/05_reinforcement_learning.ipynb) · [Informe y demostración](docs/desarrollo/06_informe_reinforcement.md) · [Métricas](outputs/metrics/reinforcement_summary.json) · [Gráficos](outputs/figures/reinforcement/)
 
-La Fase 7, dedicada a la comparación integral, espera autorización.
+Fase 7. Comparación integral completada. Los seis cuadernos están implementados y ejecutados. El cuaderno integral lee las exportaciones de las fases anteriores y mantiene separadas las métricas de pronóstico, agrupamiento y simulación.
+
+[Cuaderno integral](notebooks/06_model_comparison.ipynb) · [Informe](docs/desarrollo/07_informe_comparison.md) · [Métricas integradas](outputs/metrics/integrated_results.csv) · [Plan del dashboard](docs/desarrollo/plan_dashboard.md) · [Evidencias de defensa](docs/desarrollo/evidencias_exposicion.md)
+
+La implementación del dashboard queda pendiente de autorización.
 
