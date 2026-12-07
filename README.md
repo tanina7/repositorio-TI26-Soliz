@@ -49,11 +49,15 @@ En Linux o macOS, el intérprete equivalente es `.venv/bin/python`.
 
 ## Estado
 
-Fase 3. Preprocesamiento completado. El cuaderno verifica el archivo original y prepara las tres familias de tablas, con un corte cronológico para el árbol y otro para la calibración y evaluación del Bandit. Usa **Ejecutar todo** en `notebooks/02_preprocessing.ipynb` con el kernel `.venv`, desde la raíz o la carpeta de cuadernos, para regenerar los resultados.
+Fase 4. Aprendizaje supervisado completado. El árbol de regresión elige hiperparámetros con validación cronológica y deja diciembre para la evaluación final. En prueba obtuvo un MAE de 17,13 ascensos por bloque. La media histórica por ruta y hora obtuvo 16,15.
 
 [Cuaderno EDA](notebooks/01_EDA.ipynb) · [Informe EDA](docs/desarrollo/02_informe_eda.md) · [Indicadores JSON](outputs/metrics/eda_summary.json) · [Gráficos](outputs/figures/eda/)
 
 [Cuaderno de preprocesamiento](notebooks/02_preprocessing.ipynb) · [Informe](docs/desarrollo/03_informe_preprocessing.md) · [Diccionario](docs/desarrollo/diccionario_datos_procesados.md) · [Indicadores](outputs/metrics/preprocessing_summary.json)
 
-La Fase 4, dedicada al árbol de regresión, espera autorización.
+[Cuaderno supervisado](notebooks/03_supervised_model.ipynb) · [Informe y demostración local](docs/desarrollo/04_informe_supervised.md) · [Métricas](outputs/metrics/supervised_summary.json) · [Gráficos](outputs/figures/supervised/)
+
+Para reproducir la Fase 4, ejecuta el cuaderno supervisado con el kernel de `.venv`. Para verificar las exportaciones desde la raíz, ejecuta `.\.venv\Scripts\python.exe -m unittest discover -s tests`. El informe incluye una demostración que usa el pipeline guardado sin volver a ajustar el modelo.
+
+La Fase 5, dedicada al clustering jerárquico, espera autorización.
 

@@ -11,6 +11,8 @@
 
 ## Cierre de cada fase
 
+Durante cada fase, registra commits incrementales en puntos funcionales verificados. Cuando haya selección de hiperparámetros, conserva un punto de control con la configuración elegida antes de evaluar la prueba reservada.
+
 1. Ejecuta las pruebas de aceptación correspondientes.
 2. Revisa los archivos modificados y los cambios que se incluirán en Git.
 3. Actualiza la documentación de la fase y el estado del proyecto.
