@@ -1,0 +1,36 @@
+familia,variante,rutas_comunes,grupos_referencia,grupos_variante,ARI
+enlace,ward,39,2,2,0.0631726719701
+enlace,complete,39,2,2,0.0631726719701
+enlace,single,39,2,2,-0.0263157894737
+cantidad,3,39,2,3,0.648648648649
+características,solo nivel,39,2,2,-0.0385164051355
+características,solo patrón horario,39,2,2,1
+características,sin índice de las 21,39,2,2,0.63605108055
+características,con tipo de día,39,2,2,-0.0263157894737
+características,mediana en lugar de media,39,2,2,1
+características,con variabilidad relativa,39,2,2,-0.0263157894737
+características,con carga,39,2,2,-0.0263157894737
+sin una fecha,2021-07-02,39,2,2,1
+sin una fecha,2021-07-11,39,2,2,1
+sin una fecha,2021-07-26,36,2,2,-0.0285714285714
+sin una fecha,2021-07-31,39,2,2,-0.0263157894737
+sin una fecha,2021-08-03,39,2,2,-0.0263157894737
+sin una fecha,2021-08-17,39,2,2,1
+sin una fecha,2021-08-21,39,2,2,-0.0263157894737
+sin una fecha,2021-08-22,39,2,2,-0.0263157894737
+sin una fecha,2021-09-05,39,2,2,-0.0263157894737
+sin una fecha,2021-09-14,37,2,2,1
+sin una fecha,2021-09-16,39,2,2,1
+sin una fecha,2021-09-26,39,2,2,-0.0263157894737
+sin una fecha,2021-10-02,38,2,2,-0.027027027027
+sin una fecha,2021-10-09,39,2,2,-0.0263157894737
+sin una fecha,2021-10-14,39,2,2,-0.0263157894737
+sin una fecha,2021-10-15,39,2,2,1
+sin una fecha,2021-11-08,39,2,2,1
+sin una fecha,2021-11-18,39,2,2,-0.0263157894737
+sin una fecha,2021-11-21,39,2,2,-0.0263157894737
+sin una fecha,2021-11-28,39,2,2,-0.0263157894737
+sin una fecha,2021-12-05,39,2,2,-0.0263157894737
+sin una fecha,2021-12-19,39,2,2,-0.0263157894737
+sin una fecha,2021-12-22,39,2,2,-0.0263157894737
+sin una fecha,2021-12-28,39,2,2,1
