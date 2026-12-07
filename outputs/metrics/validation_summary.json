@@ -1,0 +1,105 @@
+{
+  "fase": 9,
+  "estado_tecnico": "validado",
+  "referencia_publicada_fase_8": "867c85f",
+  "entorno": {
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.3",
+    "instalacion_limpia": "PASS",
+    "pip_check": "PASS",
+    "importaciones": "PASS",
+    "dependencias": {
+      "pandas": "3.1.2",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "scipy": "1.18.1",
+      "notebook": "7.6.5",
+      "ipykernel": "7.4.0",
+      "nbformat": "5.11.1",
+      "streamlit": "1.68.0",
+      "plotly": "6.5.2",
+      "pytest": "9.0.2"
+    }
+  },
+  "pytest": {
+    "estado": "PASS",
+    "pruebas": 28,
+    "subpruebas": 37,
+    "fallos": 0,
+    "errores": 0
+  },
+  "reproduccion": {
+    "notebooks": [
+      "01_EDA.ipynb",
+      "02_preprocessing.ipynb",
+      "03_supervised_model.ipynb",
+      "04_unsupervised_model.ipynb",
+      "05_reinforcement_learning.ipynb",
+      "06_model_comparison.ipynb"
+    ],
+    "total_artefactos": 92,
+    "identicos": 92,
+    "sha256_original": "d33b7eaf505424ace66fa9c5571cbbc9fbe51635abcc70f3641c8ed24ff7ef18",
+    "comparacion_antes_del_ajuste": {
+      "outputs/metrics/eda_summary.json": "json_distinto"
+    },
+    "diferencias": {},
+    "ajuste": "Fijar almacenamiento Python en la lectura del EDA para reproducir memoria_bytes."
+  },
+  "interfaz": {
+    "estado": "PASS",
+    "vistas": 6,
+    "salud_lanzador_http": 200,
+    "resoluciones": [
+      [
+        1366,
+        768
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "descargas": 2,
+    "solicitudes_externas": "bloqueadas",
+    "capturas": [
+      "docs/desarrollo/capturas_dashboard/01_inicio.png",
+      "docs/desarrollo/capturas_dashboard/02_dataset.png",
+      "docs/desarrollo/capturas_dashboard/07_exploratorio.png",
+      "docs/desarrollo/capturas_dashboard/03_prediccion.png",
+      "docs/desarrollo/capturas_dashboard/04_clustering.png",
+      "docs/desarrollo/capturas_dashboard/08_dendrograma.png",
+      "docs/desarrollo/capturas_dashboard/05_bandits.png",
+      "docs/desarrollo/capturas_dashboard/06_comparacion.png",
+      "docs/desarrollo/capturas_dashboard/09_modo_exposicion.png"
+    ]
+  },
+  "metodologia": {
+    "arbol": "PASS: corte cronologico, predictores, lineas base y metricas",
+    "clustering": "PASS: elegibilidad, enlace, estabilidad y asignaciones",
+    "bandit": "PASS: calibracion, acciones validas y evaluacion congelada"
+  },
+  "cumplimiento_docente": {
+    "CUMPLE": 22,
+    "CUMPLE PARCIALMENTE": 4,
+    "PENDIENTE": 4,
+    "NO APLICA": 1
+  },
+  "evidencias": [
+    "docs/desarrollo/09_informe_validacion.md",
+    "docs/desarrollo/09_matriz_cumplimiento.md",
+    "docs/desarrollo/estructura_informe_final.md",
+    "docs/desarrollo/evidencias_exposicion.md",
+    "docs/desarrollo/inventario_evidencias_finales.md"
+  ],
+  "pendientes": [
+    "PDF del informe",
+    "PDF de la presentacion",
+    "confirmacion documental de reserva",
+    "entrega formal y defensa",
+    "publicacion de Fase 9"
+  ]
+}
