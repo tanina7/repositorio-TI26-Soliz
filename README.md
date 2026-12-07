@@ -63,5 +63,9 @@ Fase 5. Clustering jerárquico completado. El enlace promedio agrupó 39 rutas e
 
 [Cuaderno de clustering](notebooks/04_unsupervised_model.ipynb) · [Informe y demostración](docs/desarrollo/05_informe_unsupervised.md) · [Métricas](outputs/metrics/unsupervised_summary.json) · [Gráficos](outputs/figures/unsupervised/)
 
-La Fase 6, dedicada a Multi-Armed Bandits, espera autorización.
+Fase 6. Multi-Armed Bandits completado. El simulador asigna vehículos adicionales entre tres rutas. Las políticas se congelaron antes de evaluar las cuatro fechas de diciembre. UCB empató con la media histórica de recompensas por alternativa y Epsilon-Greedy quedó ligeramente por debajo.
+
+[Cuaderno de Bandits](notebooks/05_reinforcement_learning.ipynb) · [Informe y demostración](docs/desarrollo/06_informe_reinforcement.md) · [Métricas](outputs/metrics/reinforcement_summary.json) · [Gráficos](outputs/figures/reinforcement/)
+
+La Fase 7, dedicada a la comparación integral, espera autorización.
 
