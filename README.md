@@ -59,5 +59,9 @@ Fase 4. Aprendizaje supervisado completado. El árbol de regresión elige hiperp
 
 Para reproducir la Fase 4, ejecuta el cuaderno supervisado con el kernel de `.venv`. Para verificar las exportaciones desde la raíz, ejecuta `.\.venv\Scripts\python.exe -m unittest discover -s tests`. El informe incluye una demostración que usa el pipeline guardado sin volver a ajustar el modelo.
 
-La Fase 5, dedicada al clustering jerárquico, espera autorización.
+Fase 5. Clustering jerárquico completado. El enlace promedio agrupó 39 rutas en una partición de 38 y 1, con silueta 0,3901. El cuaderno documenta la sensibilidad a variaciones de características y fechas. Usa el kernel de `.venv` para ejecutar el cuaderno o consultar los resultados persistidos mediante la demostración del informe.
+
+[Cuaderno de clustering](notebooks/04_unsupervised_model.ipynb) · [Informe y demostración](docs/desarrollo/05_informe_unsupervised.md) · [Métricas](outputs/metrics/unsupervised_summary.json) · [Gráficos](outputs/figures/unsupervised/)
+
+La Fase 6, dedicada a Multi-Armed Bandits, espera autorización.
 
