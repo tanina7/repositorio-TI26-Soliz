@@ -71,5 +71,16 @@ Fase 7. Comparación integral completada. Los seis cuadernos están implementado
 
 [Cuaderno integral](notebooks/06_model_comparison.ipynb) · [Informe](docs/desarrollo/07_informe_comparison.md) · [Métricas integradas](outputs/metrics/integrated_results.csv) · [Plan del dashboard](docs/desarrollo/plan_dashboard.md) · [Evidencias de defensa](docs/desarrollo/evidencias_exposicion.md)
 
-La implementación del dashboard queda pendiente de autorización.
+Fase 8. **CapMetro Analytics** reúne seis vistas interactivas, consultas de los modelos persistidos y una simulación de calibración por sesión.
+
+Desde la raíz del proyecto, instala las dependencias y abre Streamlit:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Abre `http://127.0.0.1:8501` o la URL local de la terminal. Con el entorno activado también puedes usar `python -m streamlit run app.py`. [Informe del dashboard](docs/desarrollo/08_informe_dashboard.md) · [Guía de demostración](docs/desarrollo/guia_demostracion_dashboard.md)
+
+La validación integral de la Fase 9 queda pendiente de autorización.
 
