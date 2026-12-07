@@ -34,6 +34,8 @@ El periodo corresponde a una muestra discontinua de 2021 con cuatro horas observ
 
 ## Validación visual
 
+La suite aprobó 28 pruebas, incluidas cinco de dashboard. AppTest verificó navegación, modo exposición, filtros vacíos, predicción, consulta y corte de clustering, y el ciclo de simulación hasta su terminación y reinicio. Se reprodujo también el manejo de archivos ausentes. `pip check` confirmó la compatibilidad de las dependencias y Git verificó la integridad de los datos, notebooks y artefactos experimentales anteriores.
+
 Se inició el servidor local en Windows y se abrieron las seis secciones en Microsoft Edge a 1366 × 768 y 1920 × 1080. La prueba bloqueó solicitudes externas y comprobó que cada sección cargara sin desbordamiento horizontal de página. Las capturas se tomaron a 1920 × 1080.
 
 | Capturas reales | Capturas reales |
