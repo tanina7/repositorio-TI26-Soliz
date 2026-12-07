@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from dashboard.components import DIAS, barras, encabezado, formato, grafico, imagen, indicadores, paginar
+from dashboard.components import DIAS, MESES, barras, encabezado, formato, grafico, imagen, indicadores, paginar
 from dashboard.loaders import leer_csv, metrica
 
 
@@ -33,9 +33,15 @@ def filtrar(datos, filtros):
 
 def controles(datos, clave):
     campos = [("mes","Mes"),("fecha_apc","Fecha"),("hora","Horario"),("ruta","Ruta"),("fin_semana","Tipo de día")]
-    etiquetas = {"fin_semana": lambda v:"Fin de semana" if v else "Laboral", "hora":lambda h:f"{h:02d}:00"}
+    def limpiar():
+        for campo, _ in campos:
+            st.session_state[f"{clave}_{campo}"] = []
+
+    st.button("Restablecer filtros", key=f"restablecer_{clave}", on_click=limpiar)
+    etiquetas = {"fin_semana": lambda v:"Fin de semana" if v else "Laboral",
+                 "hora":lambda h:f"{h:02d}:00", "mes":MESES.__getitem__}
     filtros = {campo: c.multiselect(etiqueta, sorted(datos[campo].unique()), key=f"{clave}_{campo}",
-                                    format_func=etiquetas.get(campo,str))
+                                    format_func=etiquetas.get(campo,str), placeholder="Selecciona opciones")
                for c,(campo,etiqueta) in zip(st.columns(len(campos)),campos)}
     return filtrar(datos,filtros)
 
@@ -62,13 +68,14 @@ def mostrar(exposicion, icono):
             st.caption("Los promedios de hora, mes y tipo de día suman primero las rutas filtradas en cada bloque fecha–hora. Las sumas de la muestra no representan totales operativos mensuales.")
             simultaneos = datos.groupby(["fecha_apc","hora","dia_semana","mes","fin_semana"],as_index=False).passenger_demand.sum()
             rutas = datos.groupby("ruta").passenger_demand.mean().nlargest(12).rename("media").reset_index()
-            rutas["ruta"] = rutas.ruta.astype(str)
-            barras(rutas,"ruta","media","Media por bloque de ruta · hasta 12 rutas","eda_ruta")
+            rutas["ruta"] = rutas.ruta.map(lambda ruta: f"Ruta {ruta}")
+            barras(rutas.sort_values("media"),"media","ruta","Media por bloque de ruta · hasta 12 rutas",
+                   "eda_ruta",orientation="h",labels={"media":"Ascensos por bloque","ruta":"Ruta"})
             pares = [("hora","Horario"),("mes","Mes"),("fin_semana","Tipo de día")]
             for col,(clave,titulo) in zip(st.columns(3),pares):
                 with col:
                     g=simultaneos.groupby(clave).passenger_demand.agg(media="mean",bloques="size").reset_index()
-                    g[clave]=g[clave].map(lambda v: f"{v:02d}:00" if clave=="hora" else ("Fin de semana" if v else "Laboral") if clave=="fin_semana" else str(v))
+                    g[clave]=g[clave].map(lambda v: f"{v:02d}:00" if clave=="hora" else ("Fin de semana" if v else "Laboral") if clave=="fin_semana" else MESES[v])
                     barras(g,clave,"media",titulo,f"eda_{clave}",hover_data=["bloques"])
             mapa = simultaneos.pivot_table(index="dia_semana",columns="hora",values="passenger_demand",aggfunc="mean")
             mapa.index = [DIAS[i] for i in mapa.index]

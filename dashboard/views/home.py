@@ -24,9 +24,6 @@ def mostrar(exposicion, icono):
     with derecha:
         barras(pd.DataFrame(eda["hora"]).assign(hora=lambda t:t.hora.map(lambda h:f"{h:02d}:00")),
                "hora", "media", "Ascensos por bloque observado y hora", "inicio_hora")
-    if not exposicion:
-        rutas = pd.DataFrame(eda["ruta"]).nlargest(10,"media").assign(ruta=lambda t:t.ruta.astype(str))
-        barras(rutas, "ruta","media","Rutas con mayor media por bloque", "inicio_rutas")
     arbol = next(x for x in resumen["supervisado"]["metricas"] if x["modelo"]=="arbol_final")
     clu = resumen["clustering"]["seleccion"]
     ucb = next(x for x in resumen["bandit"]["metricas"] if x["estrategia"]=="ucb")
@@ -45,3 +42,8 @@ def mostrar(exposicion, icono):
             st.write(descripcion)
             for etiqueta, valor in valores:
                 st.metric(etiqueta, valor)
+    rutas = pd.DataFrame(eda["ruta"]).nlargest(8 if exposicion else 12, "media").sort_values("media")
+    rutas["ruta"] = rutas.ruta.map(lambda ruta: f"Ruta {ruta}")
+    barras(rutas, "media", "ruta", "Rutas con mayor demanda promedio", "inicio_rutas",
+           orientation="h", hover_data=["bloques"], labels={"media": "Ascensos por bloque",
+           "ruta": "Ruta", "bloques": "Bloques observados"})

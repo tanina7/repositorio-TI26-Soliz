@@ -12,11 +12,20 @@ PAGINAS = {
     "Simulación Multi-Armed Bandits": ("simulation", ":material/directions_bus:"),
     "Comparación y conclusiones": ("comparison", ":material/analytics:"),
 }
+ICONOS = dict(zip(PAGINAS, ["⌂", "▤", "↗", "◇", "🚌", "▥"]))
 
 st.set_page_config(page_title="CapMetro Analytics", page_icon="🚌", layout="wide")
+st.html("""<style>
+div[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border-radius: 0.65rem;
+    padding: 0.65rem 0.85rem;
+}
+</style>""")
 with st.sidebar:
     st.title("🚌 CapMetro Analytics")
-    pagina = st.radio("Navegación", list(PAGINAS), key="pagina")
+    pagina = st.radio("Navegación", list(PAGINAS), key="pagina",
+                      format_func=lambda nombre: f"{ICONOS[nombre]}  {nombre}")
     exposicion = st.toggle("Modo exposición", key="exposicion")
     st.divider()
     st.markdown("**Tanina Magdiel Soliz Quispe**  \nUniversidad del Valle")

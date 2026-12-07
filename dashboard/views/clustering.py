@@ -35,7 +35,13 @@ def mostrar(exposicion, icono):
     st.warning(f"La partición se reprodujo en {int(np.isclose(igual.ARI,1).sum())} de {len(igual)} ejercicios al retirar una fecha. La ruta 17 forma el grupo unitario.")
     definitivo, consulta, corte, cobertura=st.tabs(["Grupos definitivos","Consultar ruta","Explorar corte","Cobertura y estabilidad"])
     with definitivo:
-        st.dataframe(perfiles[["grupo","nombre","rutas","integrantes","demanda_media"]],hide_index=True,width="stretch")
+        st.dataframe(perfiles[["grupo","nombre","rutas","demanda_media"]],hide_index=True,width="stretch")
+        with st.expander("Integrantes de cada grupo"):
+            for fila in perfiles.itertuples():
+                miembros = [int(ruta) for ruta in str(fila.integrantes).split("|")]
+                st.markdown(f"**🔵 Grupo {fila.grupo}**" if fila.grupo == 1 else f"**🟣 Grupo {fila.grupo}**")
+                st.dataframe(pd.DataFrame({"Ruta":miembros}), hide_index=True,
+                             height=min(240, 36+35*len(miembros)), width="stretch")
         a,b=st.columns(2)
         with a:
             imagen("unsupervised/10_demanda_horaria.png","Demanda horaria por grupo")
@@ -51,7 +57,8 @@ def mostrar(exposicion, icono):
         vecinos=st.slider("Cantidad de vecinos",1,min(10,len(rutas)-1),5)
         r=consultar(ruta,vecinos)
         indicadores([("Grupo",r["grupo"]),("Ascensos medios por bloque",formato(fuente.loc[ruta,"demanda_media"],2))])
-        st.write("**Rutas del grupo:** "+", ".join(map(str,r["integrantes"])))
+        with st.expander("Rutas que comparten este grupo"):
+            st.dataframe(pd.DataFrame({"Ruta":r["integrantes"]}),hide_index=True,height=min(240,36+35*len(r["integrantes"])))
         perfil=r["perfil_horario"].copy()
         perfil.index=[f"{c[-2:]}:00" for c in perfil.index]
         grafico(px.line(perfil,markers=True,labels={"index":"Horario","value":"Ascensos por bloque"}),"perfil_ruta")
@@ -62,7 +69,7 @@ def mostrar(exposicion, icono):
         altura=st.slider("Altura de corte",0.0,maxima,float(resumen["altura"] or maxima/2),step=maxima/300)
         r=explorar_corte(RAIZ,altura)
         st.metric("Grupos exploratorios",r["cantidad_grupos"])
-        st.caption("El corte interactivo conserva las asignaciones definitivas.")
+        st.caption(f"Corte definitivo: {formato(resumen['altura'],4)}. El corte interactivo conserva las asignaciones definitivas.")
         arbol=dendrogram(enlace,labels=list(map(str,resumen["orden_rutas"])),no_plot=True)
         fig=go.Figure(data=[go.Scatter(x=x,y=y,mode="lines",line={"color":"#6495CE"},showlegend=False,hoverinfo="skip")
                             for x,y in zip(arbol["icoord"],arbol["dcoord"])])

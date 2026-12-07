@@ -6,7 +6,7 @@ import plotly.express as px
 import streamlit as st
 
 from bandit import Configuracion, alternativas, consulta_politica, demostracion
-from dashboard.components import barras, encabezado, formato, grafico, imagen, indicadores
+from dashboard.components import AZUL, ROSA, VIOLETA, barras, encabezado, formato, grafico, imagen, indicadores
 from dashboard.loaders import RAIZ, metrica, tabla
 
 ESTRATEGIAS={"epsilon":"Epsilon-Greedy","ucb":"UCB","aleatoria":"Aleatoria",
@@ -23,7 +23,7 @@ def asignacion_visual(asignacion):
     for col,(ruta,n) in zip(st.columns(len(asignacion)),asignacion.items()):
         with col.container(border=True):
             st.write(f"**Ruta {ruta}**")
-            st.write("🚌 "*n if n else "Sin vehículos adicionales")
+            st.markdown(f"### {('🚌 ' * n).strip() if n else '—'}")
             st.caption(f"{n} vehículos asignados")
 
 
@@ -131,9 +131,21 @@ def mostrar(exposicion,icono):
         st.caption(f"Prueba congelada · {len(resumen['fechas_evaluacion'])} escenarios de diciembre · rutas "+", ".join(map(str,p["rutas"])))
         datos=tabla("bandit_strategy_comparison").assign(estrategia=lambda t:t.estrategia.map(ESTRATEGIAS))
         st.info("UCB empató con la política fija histórica. El oráculo conoce la demanda de cada escenario y sirve como referencia.")
-        barras(datos,"estrategia","recompensa_media","Recompensa media por escenario","ban_prueba")
-        columnas=["estrategia","recompensa_media","cobertura_pct","adicional","regret_dinamico","costo"]
-        st.dataframe(datos[columnas] if exposicion else datos,hide_index=True,width="stretch")
+        fig=px.bar(datos,x="estrategia",y="recompensa_media",color="estrategia",
+                   title="Recompensa media por escenario",
+                   color_discrete_map={"Aleatoria":"#75658A","Fija histórica":AZUL,"Epsilon-Greedy":ROSA,
+                                       "UCB":VIOLETA,"Oráculo":"#302344"},
+                   labels={"estrategia":"Estrategia","recompensa_media":"Unidades normalizadas"})
+        fig.update_layout(showlegend=False)
+        grafico(fig,"ban_prueba")
+        columnas={"estrategia":"Estrategia","recompensa_media":"Recompensa media",
+                  "cobertura_pct":"Cobertura (%)","adicional":"Ascensos adicionales","vehiculos":"Vehículos",
+                  "regret_dinamico":"Regret frente al oráculo"}
+        st.dataframe(datos[list(columnas)].rename(columns=columnas).round(2),hide_index=True,width="stretch")
+        st.caption("Recompensa en unidades normalizadas por escenario. Ascensos adicionales, vehículos y regret acumulan las cuatro fechas y se promedian entre semillas.")
+        if not exposicion:
+            with st.expander("Tabla técnica completa"):
+                st.dataframe(datos,hide_index=True,width="stretch")
         ucb=pd.Series([s["accion"] for s in p["congeladas"]["ucb"]]).mode().iat[0]
         st.subheader("Asignación más recomendada por UCB")
         asignacion_visual(dict(zip(p["rutas"],p["acciones"][ucb])))

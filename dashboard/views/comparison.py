@@ -30,9 +30,20 @@ def mostrar(exposicion,icono):
             ["Asignación simulada","Demanda y recompensa","Acciones y cobertura","Recompensa y regret"],
         ],columns=["Objetivo","Entrada","Salida","Evaluación"])
         st.dataframe(matriz,hide_index=True,width="stretch")
+        arbol_cfg=resumen["supervisado"]["seleccion"]
+        bandit_cfg=resumen["bandit"]["politica"]["hiperparametros"]
+        parametros=pd.DataFrame([
+            ("Árbol","Profundidad máxima",str(arbol_cfg["max_depth"] or "Sin límite"),"Límite de niveles del árbol"),
+            ("Árbol","Mínimo para dividir",str(arbol_cfg["min_samples_split"]),"Observaciones necesarias para intentar un corte"),
+            ("Árbol","Mínimo por hoja",str(arbol_cfg["min_samples_leaf"]),"Observaciones mínimas después de dividir"),
+            ("Clustering","Enlace y grupos",f"{clu['metodo']} · {clu['k']}","Distancia entre grupos y corte elegido"),
+            ("Bandits","Epsilon",formato(bandit_cfg["epsilon"],2),"Probabilidad de explorar aleatoriamente"),
+            ("Bandits","Coeficiente UCB",str(bandit_cfg["ucb"]),"Peso del término de exploración"),
+        ],columns=["Enfoque","Parámetro","Valor","Interpretación"])
+        st.dataframe(parametros,hide_index=True,width="stretch")
         if not exposicion:
-            st.json({"Árbol":resumen["supervisado"]["seleccion"],"Clustering":{"enlace":clu["metodo"],"grupos":clu["k"]},
-                     "Bandits":resumen["bandit"]["politica"]["hiperparametros"]})
+            with st.expander("Configuración técnica en JSON"):
+                st.json({"Árbol":arbol_cfg,"Clustering":clu,"Bandits":bandit_cfg})
     datos=tabla("integrated_results")
     st.subheader(f"Resultados integrados · {len(datos)} métricas")
     for col,campo in zip(st.columns(4),["enfoque","algoritmo","contexto","conjunto"]):

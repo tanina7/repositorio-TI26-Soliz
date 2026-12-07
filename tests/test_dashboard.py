@@ -32,7 +32,8 @@ class DashboardTest(unittest.TestCase):
         self.assertEqual(normal["Eventos originales"], formato(traza["eventos_originales"]))
         app.sidebar.toggle[0].set_value(True).run()
         self.assertEqual(normal, {m.label: m.value for m in app.metric})
-        for pagina in app.sidebar.radio[0].options[1:]:
+        for opcion in app.sidebar.radio[0].options[1:]:
+            pagina = opcion.split(maxsplit=1)[-1]
             with self.subTest(pagina=pagina):
                 app.sidebar.radio[0].set_value(pagina).run()
                 self.assertFalse(list(app.exception))
@@ -47,6 +48,9 @@ class DashboardTest(unittest.TestCase):
         fecha = next(f for f in app.multiselect(key="exploracion_fecha_apc").options if f.startswith("2021-12"))
         app.multiselect(key="exploracion_fecha_apc").set_value([fecha]).run()
         self.assertTrue(any("No hay observaciones" in i.value for i in app.info))
+        app.button(key="restablecer_exploracion").click().run()
+        self.assertEqual(app.multiselect(key="exploracion_mes").value, [])
+        self.assertEqual(app.multiselect(key="exploracion_fecha_apc").value, [])
 
     def test_prediccion_y_consulta(self):
         app = self.abrir("Predicción de demanda")

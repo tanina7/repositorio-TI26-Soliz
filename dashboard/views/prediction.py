@@ -27,9 +27,12 @@ def mostrar(exposicion, icono):
             st.warning(str(error))
     if "prediccion_resultado" in st.session_state:
         r,h,resultado=st.session_state.prediccion_resultado
-        indicadores([("Ascensos estimados",formato(resultado["ascensos_estimados"],2)),("Ruta y horario",f"{r} · {h:02d}:00"),
-                     ("Tipo de día","Fin de semana" if resultado["fin_semana"] else "Laboral"),
-                     ("Bloques históricos",resultado["bloques_historicos"])])
+        with st.container(border=True):
+            st.subheader("Tu estimación")
+            st.metric("Ascensos estimados por bloque de una hora",formato(resultado["ascensos_estimados"],2))
+            indicadores([("Ruta y horario",f"{r} · {h:02d}:00"),
+                         ("Tipo de día","Fin de semana" if resultado["fin_semana"] else "Laboral"),
+                         ("Bloques históricos",resultado["bloques_historicos"])])
         for aviso in resultado["avisos"]:
             st.warning(aviso)
         st.caption("Una estimación decimal representa la media de la hoja del árbol para un bloque del contexto de 2021.")
@@ -38,9 +41,11 @@ def mostrar(exposicion, icono):
     etiquetas={"media_global":"Media global","media_ruta":"Media por ruta","media_ruta_hora":"Media ruta–hora","arbol_final":"Árbol"}
     comparacion["modelo"]=comparacion.modelo.map(etiquetas)
     arbol=comparacion.loc[comparacion.modelo.eq("Árbol")].iloc[0]
-    indicadores([(k,formato(arbol[k],2)) for k in ["MAE","MSE","RMSE","R2"]])
+    indicadores([(k if k!="R2" else "R²",formato(arbol[k],2)) for k in ["MAE","MSE","RMSE","R2"]])
     st.info("La media histórica ruta–hora obtuvo el menor MAE en diciembre. MAE y RMSE se expresan en ascensos, MSE en ascensos² y R² mide ajuste relativo.")
-    st.dataframe(comparacion.drop(columns="conjunto").round(3),hide_index=True,width="stretch")
+    tabla_modelos=comparacion.drop(columns="conjunto").sort_values("MAE").rename(columns={"modelo":"Modelo","R2":"R²"})
+    st.dataframe(tabla_modelos.round(3),hide_index=True,width="stretch",
+                 column_config={"MAE":"MAE (ascensos)","MSE":"MSE (ascensos²)","RMSE":"RMSE (ascensos)"})
     pred=tabla("supervised_test_predictions")
     muestra=st.selectbox("Ejemplo histórico de prueba",pred.index,
                         format_func=lambda i:f"Ruta {pred.loc[i,'ruta']} · {pred.loc[i,'fecha_apc']} · {pred.loc[i,'hora']:02d}:00")

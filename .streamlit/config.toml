@@ -5,6 +5,19 @@ backgroundColor = "#F7F5FB"
 secondaryBackgroundColor = "#FFFFFF"
 textColor = "#302344"
 font = "sans serif"
+borderColor = "#DDD4EA"
+showWidgetBorder = true
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#302344"
+secondaryBackgroundColor = "#45345C"
+textColor = "#FFFFFF"
+primaryColor = "#DB82AC"
+borderColor = "#75658A"
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
