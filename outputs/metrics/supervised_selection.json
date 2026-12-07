@@ -1,0 +1,117 @@
+{
+  "parametros": {
+    "max_depth": null,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "ccp_alpha": 0.0
+  },
+  "espacio": {
+    "max_depth": [
+      3,
+      5,
+      7,
+      10,
+      15,
+      null
+    ],
+    "min_samples_split": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "min_samples_leaf": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "ccp_alpha": [
+      0.0,
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "orden": [
+    "validation_MAE",
+    "validation_RMSE",
+    "profundidad",
+    "hojas",
+    "nodos"
+  ],
+  "candidatos": 240,
+  "resultados_seleccionados": {
+    "max_depth": null,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "ccp_alpha": 0.0,
+    "profundidad": 66,
+    "nodos": 691,
+    "hojas": 346,
+    "train_MAE": 5.692834138486312,
+    "train_MSE": 110.34057971014492,
+    "train_RMSE": 10.504312433955157,
+    "train_R2": 0.979698865431518,
+    "validation_MAE": 23.12937062937063,
+    "validation_MSE": 1707.493104118104,
+    "validation_RMSE": 41.32182358171168,
+    "validation_R2": 0.7552526452193913
+  },
+  "diagnostico_expansivo_train": [
+    {
+      "fechas_ajuste": 8,
+      "fechas_evaluadas": 3,
+      "primera_evaluada": "2021-09-05",
+      "ultima_evaluada": "2021-09-16",
+      "MAE": 14.006711409395972,
+      "MSE": 544.3062080536913,
+      "RMSE": 23.330370936907354,
+      "R2": 0.8950612325356164
+    },
+    {
+      "fechas_ajuste": 11,
+      "fechas_evaluadas": 3,
+      "primera_evaluada": "2021-09-26",
+      "ultima_evaluada": "2021-10-09",
+      "MAE": 21.40131578947369,
+      "MSE": 1669.9488913255361,
+      "RMSE": 40.86500815276483,
+      "R2": 0.7066728611264113
+    },
+    {
+      "fechas_ajuste": 14,
+      "fechas_evaluadas": 3,
+      "primera_evaluada": "2021-10-14",
+      "ultima_evaluada": "2021-11-08",
+      "MAE": 15.730525362318842,
+      "MSE": 813.9267436594204,
+      "RMSE": 28.529401389784194,
+      "R2": 0.8684665706156092
+    }
+  ],
+  "fechas_ajuste_busqueda": [
+    "2021-07-02",
+    "2021-07-11",
+    "2021-07-26",
+    "2021-07-31",
+    "2021-08-03",
+    "2021-08-17",
+    "2021-08-21",
+    "2021-08-22",
+    "2021-09-05",
+    "2021-09-14",
+    "2021-09-16",
+    "2021-09-26",
+    "2021-10-02",
+    "2021-10-09",
+    "2021-10-14",
+    "2021-10-15",
+    "2021-11-08"
+  ],
+  "fechas_validacion_busqueda": [
+    "2021-11-18",
+    "2021-11-21",
+    "2021-11-28"
+  ]
+}
