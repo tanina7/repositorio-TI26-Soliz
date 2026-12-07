@@ -1,0 +1,280 @@
+enfoque,algoritmo,metrica,valor,unidad,contexto,conjunto,fuente
+supervisado,media_global,MAE,51.8586781488,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,MSE,5435.19276413,ascensos²,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,RMSE,73.7237598344,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,R2,0,adimensional,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,MAE,17.7666259861,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,MSE,1039.36586325,ascensos²,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,RMSE,32.239197621,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,R2,0.808771112939,adimensional,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,MAE,10.323389694,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,MSE,327.62529075,ascensos²,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,RMSE,18.1004223915,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,R2,0.939721495636,adimensional,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,MAE,0,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,MSE,0,ascensos²,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,RMSE,0,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,R2,1,adimensional,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,MAE,52.9906253167,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,MSE,6979.73933276,ascensos²,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,RMSE,83.5448342674,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,R2,-0.000456596065915,adimensional,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,MAE,30.8659420645,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,MSE,2786.43839418,ascensos²,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,RMSE,52.786725549,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,R2,0.600599601492,adimensional,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,MAE,23.589035964,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,MSE,1990.09420991,ascensos²,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,RMSE,44.6104719759,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,R2,0.714745381714,adimensional,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,MAE,23.993006993,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,MSE,1946.4965035,ascensos²,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,RMSE,44.1191172112,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_inicial,R2,0.720994556774,adimensional,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,MAE,5.69283413849,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,MSE,110.34057971,ascensos²,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,RMSE,10.504312434,ascensos,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,R2,0.979698865432,adimensional,Pronóstico por bloque observado,entrenamiento,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,MAE,23.1293706294,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,MSE,1707.49310412,ascensos²,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,RMSE,41.3218235817,ascensos,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_seleccionado,R2,0.755252645219,adimensional,Pronóstico por bloque observado,validacion,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,MAE,49.481388848,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,MSE,4607.7940541,ascensos²,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,RMSE,67.8807340421,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_global,R2,-0.0120210250374,adimensional,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,MAE,20.2655441342,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,MSE,1334.23826046,ascensos²,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,RMSE,36.5272262902,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta,R2,0.706958002867,adimensional,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,MAE,16.1515306122,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,MSE,770.478194024,ascensos²,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,RMSE,27.7574889719,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,media_ruta_hora,R2,0.830777998641,adimensional,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_final,MAE,17.1323260073,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_final,MSE,1204.44494048,ascensos²,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_final,RMSE,34.7051140392,ascensos,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+supervisado,arbol_final,R2,0.735464825695,adimensional,Pronóstico por bloque observado,prueba,outputs/metrics/supervised_model_comparison.csv
+clustering,ward,silhouette,0.214245542854,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,1.68212542726,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,10.0002498918,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,0,grupos,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,silhouette,0.184936026803,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,1.53164786418,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,9.42054757664,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,0,grupos,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,silhouette,0.238022988414,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,1.23770173961,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,10.414640842,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,0,grupos,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,silhouette,0.275499248355,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,1.07619849034,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,12.2923755564,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,0,grupos,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,silhouette,0.265052586467,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,0.962661243609,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,11.9912141822,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,1,grupos,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,silhouette,0.294295399683,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,0.889238714392,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,12.1567087988,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,1,grupos,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,silhouette,0.30605287736,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,davies_bouldin,0.780681851217,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,calinski_harabasz,12.9203111651,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,cofenetica,0.54369748801,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,unitarios,2,grupos,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,ward,ari_sklearn,1,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.214245542854,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,1.68212542726,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,10.0002498918,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,0,grupos,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.214199929982,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,1.2560075423,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,9.02681043993,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,0,grupos,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.18443157251,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,1.42757404539,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,9.38952339638,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,0,grupos,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.260182080298,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,1.10168063265,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,12.1339993547,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,0,grupos,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.246412832747,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,0.946004487608,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,11.5625984161,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,1,grupos,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.255919134645,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,0.856737826212,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,11.9105274614,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,2,grupos,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,silhouette,0.262771469791,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,davies_bouldin,0.779591194107,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,calinski_harabasz,12.2343339346,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,cofenetica,0.510407829101,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,unitarios,3,grupos,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,complete,ari_sklearn,1,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.390105878743,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.436607008285,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,4.23371669317,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,1,grupos,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.326133832095,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.423773827227,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,4.603874087,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,2,grupos,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.227990462783,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.463954501661,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,4.30941913806,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,3,grupos,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.13582472212,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.487484589458,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,4.06498883149,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,4,grupos,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.157595251551,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.610577101948,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,5.14122840864,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,4,grupos,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.203895346417,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.640266500727,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,7.42588743911,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,4,grupos,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,silhouette,0.248809136986,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,davies_bouldin,0.706009670587,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,calinski_harabasz,9.78414690397,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,cofenetica,0.813152270146,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,unitarios,4,grupos,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,average,ari_sklearn,1,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.38414311999,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.438552016492,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,4.17558654128,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,1,grupos,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,2 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.326133832095,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.423773827227,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,4.603874087,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,2,grupos,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,3 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.227990462783,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.463954501661,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,4.30941913806,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,3,grupos,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,4 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.13582472212,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.487484589458,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,4.06498883149,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,4,grupos,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,5 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.157595251551,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.610577101948,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,5.14122840864,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,4,grupos,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,6 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.10578223256,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.693995494432,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,5.23506157843,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,4,grupos,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,7 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,silhouette,0.0793342640823,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,davies_bouldin,0.659301327951,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,calinski_harabasz,4.54646661741,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,cofenetica,0.74770847102,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,unitarios,5,grupos,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+clustering,single,ari_sklearn,1,adimensional,8 grupos,Perfiles elegibles del periodo,outputs/metrics/unsupervised_model_comparison.csv
+bandit,aleatoria,recompensa_media,-45.681875,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,recompensa_acumulada,-182.7275,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,adicional,33.45625,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,sin_atender,258.29375,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,atendida,802.70625,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,cobertura_pct,75.6556314797,%,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,ociosa,131.54375,capacidad efectiva ociosa,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,costo,44,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,regret_fijo,68.8525,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,regret_dinamico,124.8525,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,aleatoria,recompensa_sd_semillas,8.29365887587,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,recompensa_media,-29.615,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,recompensa_acumulada,-118.46,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,adicional,111.5125,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,sin_atender,180.2375,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,atendida,880.7625,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,cobertura_pct,83.0124882187,%,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,ociosa,116.4875,capacidad efectiva ociosa,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,costo,60.8,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,regret_fijo,4.585,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,regret_dinamico,60.585,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,epsilon,recompensa_sd_semillas,3.4677297575,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,recompensa_media,-28.46875,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,recompensa_acumulada,-113.875,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,adicional,120,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,sin_atender,171.75,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,atendida,889.25,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,cobertura_pct,83.8124410933,%,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,ociosa,120,capacidad efectiva ociosa,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,costo,64,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,regret_fijo,0,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,regret_dinamico,56,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,fija_historica,recompensa_sd_semillas,0,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,recompensa_media,-14.46875,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,recompensa_acumulada,-57.875,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,adicional,120,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,sin_atender,171.75,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,atendida,889.25,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,cobertura_pct,83.8124410933,%,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,ociosa,0,capacidad efectiva ociosa,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,costo,32,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,regret_fijo,-56,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,regret_dinamico,0,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,oraculo,recompensa_sd_semillas,0,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,recompensa_media,-28.46875,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,recompensa_acumulada,-113.875,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,adicional,120,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,sin_atender,171.75,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,atendida,889.25,ascensos simulados,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,cobertura_pct,83.8124410933,%,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,ociosa,120,capacidad efectiva ociosa,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,costo,64,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,regret_fijo,0,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,regret_dinamico,56,unidades normalizadas,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv
+bandit,ucb,recompensa_sd_semillas,0,unidades normalizadas por escenario,Promedio entre semillas sobre los mismos escenarios,Diciembre,outputs/metrics/bandit_strategy_comparison.csv

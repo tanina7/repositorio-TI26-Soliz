@@ -1,0 +1,2018 @@
+{
+  "trazabilidad": {
+    "eventos_originales": 61668,
+    "columnas_originales": 47,
+    "ascensos_originales": 67277,
+    "eventos_admitidos": 59910,
+    "eventos_excluidos": 1758,
+    "ascensos_admitidos": 63934,
+    "ascensos_excluidos": 3343,
+    "bloques": 1153,
+    "rutas_provisionales": 67,
+    "fechas_apc": 24,
+    "horas": [
+      7,
+      11,
+      17,
+      21
+    ],
+    "dimensiones": {
+      "supervised_dataset": [
+        1153,
+        11
+      ],
+      "clustering_profiles": [
+        67,
+        28
+      ],
+      "bandit_demand": [
+        1153,
+        13
+      ],
+      "bandit_calibration": [
+        971,
+        13
+      ],
+      "bandit_evaluation": [
+        182,
+        13
+      ],
+      "exclusiones_eventos": [
+        1758,
+        11
+      ]
+    }
+  },
+  "fuentes": {
+    "json": {
+      "eda": "outputs/metrics/eda_summary.json",
+      "preprocesamiento": "outputs/metrics/preprocessing_summary.json",
+      "supervisado": "outputs/metrics/supervised_summary.json",
+      "clustering": "outputs/metrics/unsupervised_summary.json",
+      "bandit": "outputs/metrics/reinforcement_summary.json"
+    },
+    "csv": {
+      "supervisado": "outputs/metrics/supervised_model_comparison.csv",
+      "predicciones": "outputs/metrics/supervised_test_predictions.csv",
+      "errores": "outputs/metrics/supervised_errors_by_group.csv",
+      "busqueda_arbol": "outputs/metrics/supervised_hyperparameter_search.csv",
+      "configuraciones": "outputs/metrics/unsupervised_model_comparison.csv",
+      "asignaciones": "outputs/metrics/clustering_assignments.csv",
+      "perfiles": "outputs/metrics/cluster_profiles.csv",
+      "estabilidad": "outputs/metrics/clustering_stability.csv",
+      "estrategias": "outputs/metrics/bandit_strategy_comparison.csv",
+      "evaluacion_bandit": "outputs/metrics/bandit_evaluation_results.csv",
+      "curvas_bandit": "outputs/metrics/bandit_learning_curves.csv",
+      "sensibilidad_bandit": "outputs/metrics/bandit_sensitivity.csv",
+      "busqueda_bandit": "outputs/metrics/bandit_hyperparameter_search.csv"
+    },
+    "figuras": {
+      "Flujo del proyecto": "outputs/figures/comparison/01_flujo_proyecto.png",
+      "Balance de conservación": "outputs/figures/comparison/02_conservacion.png",
+      "Árbol y líneas base": "outputs/figures/supervised/01_comparacion_prueba.png",
+      "Importancia en el árbol": "outputs/figures/supervised/07_importancias.png",
+      "Método de enlace y silueta": "outputs/figures/unsupervised/05_comparacion_silueta.png",
+      "Dendrograma definitivo": "outputs/figures/unsupervised/07_dendrograma_definitivo.png",
+      "Perfiles horarios": "outputs/figures/unsupervised/10_demanda_horaria.png",
+      "Estrategias Bandit": "outputs/figures/reinforcement/08_evaluacion.png",
+      "Evolución de recompensas": "outputs/figures/reinforcement/04_recompensa_acumulada.png",
+      "Atención y faltantes simulados": "outputs/figures/reinforcement/09_servicio.png"
+    },
+    "datos": {
+      "supervised_dataset": "data/processed/supervised_dataset.csv",
+      "clustering_profiles": "data/processed/clustering_profiles.csv",
+      "bandit_demand": "data/processed/bandit_demand.csv",
+      "bandit_calibration": "data/processed/bandit_calibration.csv",
+      "bandit_evaluation": "data/processed/bandit_evaluation.csv",
+      "exclusiones_eventos": "data/processed/exclusiones_eventos.csv"
+    },
+    "original": "data/raw/capital_metro_muestra_2021.csv"
+  },
+  "sha256_entradas": {
+    "data/raw/capital_metro_muestra_2021.csv": "d33b7eaf505424ace66fa9c5571cbbc9fbe51635abcc70f3641c8ed24ff7ef18",
+    "data/processed/bandit_calibration.csv": "510badf5735ce625a227c6cc4a889e04e3124fdf45c48394a723e9e15eb4cc27",
+    "data/processed/bandit_demand.csv": "8fe9c6f56c45a079fc8e74afcec7a5f74b319db4b604c1d9cca874ea526a4ce9",
+    "data/processed/bandit_evaluation.csv": "2b6c795c73dfa7be58311138a742a6eac85eab8693a81b161822f8c43a11a25b",
+    "data/processed/clustering_profiles.csv": "876854fe5f9d17af578843092bed5ab30c863d9b61fc0c5ce687a1458442c52a",
+    "data/processed/exclusiones_eventos.csv": "432a797c1c23465ed8de5aaf553451c11a6cb75441e1e6aba511b17f875e9269",
+    "data/processed/supervised_dataset.csv": "f5dd836b50a9314781055f65d2dadc0f0512a293f64602c3f0924e74ddd8d178",
+    "data/processed/supervised_test.csv": "0a1790d02412591ad925a1e7fa53fb69c82ad76c8c13dd08d57aff523cc79fa2",
+    "data/processed/supervised_train.csv": "779cde68c66d71fc04e5e20b511c0d59b539f963d1a33eb75f0dd49ea5997aeb",
+    "data/processed/supervised_validation.csv": "50825d0eb6b1c750c80f18f5ead7425f1a43d3b62f39e89ff67fbdd9e576d585",
+    "outputs/models/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/models/bandit_policy.json": "1d06be0ed681270d4f5b47734a7fced0d19255bb90b13d51c5fcace84cc6162c",
+    "outputs/models/clustering_scaler.joblib": "83e0df10671a8963bd07b853f1ad25f65b846fa66010bd10972294fde0482c60",
+    "outputs/models/decision_tree_pipeline.joblib": "628a583b3fdb5ef155b54501fdc5041c31e24ea8dcf0adede105eb048133779d",
+    "outputs/models/decision_tree_rules.txt": "af4a3a4064d4a73d66a08aaa0798f0fd5ec3816e8d5553bdb627f3d8e48e9a68",
+    "outputs/models/hierarchical_linkage.npy": "03c4cae819f5df05ee895fcfc08aeb561fa74f2ccd1086029754da671d847a7d"
+  },
+  "supervisado": {
+    "metricas": [
+      {
+        "conjunto": "entrenamiento",
+        "modelo": "media_global",
+        "MAE": 51.8586781488,
+        "MSE": 5435.19276413,
+        "RMSE": 73.7237598344,
+        "R2": 0.0
+      },
+      {
+        "conjunto": "entrenamiento",
+        "modelo": "media_ruta",
+        "MAE": 17.7666259861,
+        "MSE": 1039.36586325,
+        "RMSE": 32.239197621,
+        "R2": 0.808771112939
+      },
+      {
+        "conjunto": "entrenamiento",
+        "modelo": "media_ruta_hora",
+        "MAE": 10.323389694,
+        "MSE": 327.62529075,
+        "RMSE": 18.1004223915,
+        "R2": 0.939721495636
+      },
+      {
+        "conjunto": "entrenamiento",
+        "modelo": "arbol_inicial",
+        "MAE": 0.0,
+        "MSE": 0.0,
+        "RMSE": 0.0,
+        "R2": 1.0
+      },
+      {
+        "conjunto": "validacion",
+        "modelo": "media_global",
+        "MAE": 52.9906253167,
+        "MSE": 6979.73933276,
+        "RMSE": 83.5448342674,
+        "R2": -0.000456596066
+      },
+      {
+        "conjunto": "validacion",
+        "modelo": "media_ruta",
+        "MAE": 30.8659420645,
+        "MSE": 2786.43839418,
+        "RMSE": 52.786725549,
+        "R2": 0.600599601492
+      },
+      {
+        "conjunto": "validacion",
+        "modelo": "media_ruta_hora",
+        "MAE": 23.589035964,
+        "MSE": 1990.09420991,
+        "RMSE": 44.6104719759,
+        "R2": 0.714745381714
+      },
+      {
+        "conjunto": "validacion",
+        "modelo": "arbol_inicial",
+        "MAE": 23.993006993,
+        "MSE": 1946.4965035,
+        "RMSE": 44.1191172112,
+        "R2": 0.720994556774
+      },
+      {
+        "conjunto": "entrenamiento",
+        "modelo": "arbol_seleccionado",
+        "MAE": 5.69283413849,
+        "MSE": 110.34057971,
+        "RMSE": 10.504312434,
+        "R2": 0.979698865432
+      },
+      {
+        "conjunto": "validacion",
+        "modelo": "arbol_seleccionado",
+        "MAE": 23.1293706294,
+        "MSE": 1707.49310412,
+        "RMSE": 41.3218235817,
+        "R2": 0.755252645219
+      },
+      {
+        "conjunto": "prueba",
+        "modelo": "media_global",
+        "MAE": 49.481388848,
+        "MSE": 4607.7940541,
+        "RMSE": 67.8807340421,
+        "R2": -0.012021025037
+      },
+      {
+        "conjunto": "prueba",
+        "modelo": "media_ruta",
+        "MAE": 20.2655441342,
+        "MSE": 1334.23826046,
+        "RMSE": 36.5272262902,
+        "R2": 0.706958002867
+      },
+      {
+        "conjunto": "prueba",
+        "modelo": "media_ruta_hora",
+        "MAE": 16.1515306122,
+        "MSE": 770.478194024,
+        "RMSE": 27.7574889719,
+        "R2": 0.830777998641
+      },
+      {
+        "conjunto": "prueba",
+        "modelo": "arbol_final",
+        "MAE": 17.1323260073,
+        "MSE": 1204.44494048,
+        "RMSE": 34.7051140392,
+        "R2": 0.735464825695
+      }
+    ],
+    "seleccion": {
+      "max_depth": null,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0
+    },
+    "importancias": {
+      "ruta": {
+        "impureza": 0.7951007960394172,
+        "permutacion_aumento_MAE": 52.445169413919416,
+        "permutacion_desviacion": 2.8667329231118197
+      },
+      "hora": {
+        "impureza": 0.12945549071290513,
+        "permutacion_aumento_MAE": 6.589629120879121,
+        "permutacion_desviacion": 1.8988993902306126
+      },
+      "dia_semana": {
+        "impureza": 0.028850634990561397,
+        "permutacion_aumento_MAE": 0.5862866300366297,
+        "permutacion_desviacion": 0.7642202625451988
+      },
+      "mes": {
+        "impureza": 0.011072919568268898,
+        "permutacion_aumento_MAE": 0.0,
+        "permutacion_desviacion": 0.0
+      },
+      "fin_semana": {
+        "impureza": 0.0355201586888473,
+        "permutacion_aumento_MAE": 0.4604853479853478,
+        "permutacion_desviacion": 0.7437655579765654
+      }
+    },
+    "errores_por_grupo": [
+      {
+        "valor": "2021-12-05 00:00:00",
+        "n": 37,
+        "MAE": 8.16891891892,
+        "residuo_medio": 0.722972972973,
+        "grupo": "fecha_apc"
+      },
+      {
+        "valor": "2021-12-19 00:00:00",
+        "n": 35,
+        "MAE": 9.35238095238,
+        "residuo_medio": -5.52380952381,
+        "grupo": "fecha_apc"
+      },
+      {
+        "valor": "2021-12-22 00:00:00",
+        "n": 54,
+        "MAE": 19.6543209877,
+        "residuo_medio": -7.88888888889,
+        "grupo": "fecha_apc"
+      },
+      {
+        "valor": "2021-12-28 00:00:00",
+        "n": 56,
+        "MAE": 25.4851190476,
+        "residuo_medio": -24.7708333333,
+        "grupo": "fecha_apc"
+      },
+      {
+        "valor": "1",
+        "n": 4,
+        "MAE": 24.7708333333,
+        "residuo_medio": -24.7708333333,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "2",
+        "n": 4,
+        "MAE": 8.6875,
+        "residuo_medio": -4.02083333333,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "3",
+        "n": 4,
+        "MAE": 21.375,
+        "residuo_medio": -17.375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "4",
+        "n": 4,
+        "MAE": 15.0625,
+        "residuo_medio": -5.5625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "5",
+        "n": 4,
+        "MAE": 1.72916666667,
+        "residuo_medio": 1.72916666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "6",
+        "n": 4,
+        "MAE": 3.25,
+        "residuo_medio": -2.75,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "7",
+        "n": 4,
+        "MAE": 98.5625,
+        "residuo_medio": -85.8125,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "10",
+        "n": 4,
+        "MAE": 51.125,
+        "residuo_medio": -51.125,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "17",
+        "n": 4,
+        "MAE": 18.25,
+        "residuo_medio": -11.25,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "18",
+        "n": 4,
+        "MAE": 12.0,
+        "residuo_medio": -7.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "19",
+        "n": 4,
+        "MAE": 12.625,
+        "residuo_medio": -12.625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "20",
+        "n": 4,
+        "MAE": 44.3125,
+        "residuo_medio": -39.9375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "30",
+        "n": 4,
+        "MAE": 6.3125,
+        "residuo_medio": 2.4375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "50",
+        "n": 2,
+        "MAE": 0.875,
+        "residuo_medio": 0.875,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "51",
+        "n": 2,
+        "MAE": 1.375,
+        "residuo_medio": 1.375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "103",
+        "n": 2,
+        "MAE": 3.375,
+        "residuo_medio": -0.625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "105",
+        "n": 2,
+        "MAE": 3.125,
+        "residuo_medio": -3.125,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "111",
+        "n": 2,
+        "MAE": 0.0,
+        "residuo_medio": 0.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "135",
+        "n": 2,
+        "MAE": 1.625,
+        "residuo_medio": -1.625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "142",
+        "n": 2,
+        "MAE": 0.625,
+        "residuo_medio": -0.625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "150",
+        "n": 1,
+        "MAE": 2.0,
+        "residuo_medio": -2.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "152",
+        "n": 2,
+        "MAE": 0.375,
+        "residuo_medio": 0.375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "171",
+        "n": 2,
+        "MAE": 2.625,
+        "residuo_medio": -2.625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "201",
+        "n": 3,
+        "MAE": 11.2777777778,
+        "residuo_medio": -6.38888888889,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "217",
+        "n": 4,
+        "MAE": 4.33333333333,
+        "residuo_medio": -2.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "228",
+        "n": 2,
+        "MAE": 5.16666666667,
+        "residuo_medio": 5.16666666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "233",
+        "n": 1,
+        "MAE": 2.5,
+        "residuo_medio": 2.5,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "237",
+        "n": 4,
+        "MAE": 4.0,
+        "residuo_medio": 2.04166666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "243",
+        "n": 4,
+        "MAE": 3.16666666667,
+        "residuo_medio": -2.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "271",
+        "n": 4,
+        "MAE": 11.875,
+        "residuo_medio": 4.5,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "300",
+        "n": 4,
+        "MAE": 75.4375,
+        "residuo_medio": -49.9375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "310",
+        "n": 4,
+        "MAE": 7.6875,
+        "residuo_medio": -7.6875,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "311",
+        "n": 4,
+        "MAE": 13.6666666667,
+        "residuo_medio": -13.3333333333,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "315",
+        "n": 4,
+        "MAE": 5.97916666667,
+        "residuo_medio": -0.979166666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "318",
+        "n": 4,
+        "MAE": 10.0,
+        "residuo_medio": -3.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "322",
+        "n": 4,
+        "MAE": 4.375,
+        "residuo_medio": 4.20833333333,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "323",
+        "n": 4,
+        "MAE": 5.83333333333,
+        "residuo_medio": 4.16666666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "324",
+        "n": 4,
+        "MAE": 10.9375,
+        "residuo_medio": -6.0625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "325",
+        "n": 4,
+        "MAE": 35.1666666667,
+        "residuo_medio": -33.6666666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "333",
+        "n": 4,
+        "MAE": 35.0,
+        "residuo_medio": -35.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "335",
+        "n": 4,
+        "MAE": 2.0,
+        "residuo_medio": 0.125,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "337",
+        "n": 4,
+        "MAE": 18.3125,
+        "residuo_medio": -15.6875,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "339",
+        "n": 3,
+        "MAE": 6.91666666667,
+        "residuo_medio": 2.69444444444,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "345",
+        "n": 4,
+        "MAE": 1.625,
+        "residuo_medio": 0.375,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "350",
+        "n": 4,
+        "MAE": 7.04166666667,
+        "residuo_medio": 4.04166666667,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "383",
+        "n": 4,
+        "MAE": 22.25,
+        "residuo_medio": -22.25,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "392",
+        "n": 4,
+        "MAE": 17.75,
+        "residuo_medio": 6.75,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "465",
+        "n": 2,
+        "MAE": 5.625,
+        "residuo_medio": -2.875,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "466",
+        "n": 2,
+        "MAE": 2.125,
+        "residuo_medio": -2.125,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "550",
+        "n": 2,
+        "MAE": 29.7083333333,
+        "residuo_medio": -29.7083333333,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "801",
+        "n": 4,
+        "MAE": 45.875,
+        "residuo_medio": -31.125,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "803",
+        "n": 4,
+        "MAE": 49.0,
+        "residuo_medio": 5.75,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "935",
+        "n": 2,
+        "MAE": 4.375,
+        "residuo_medio": -1.625,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "980",
+        "n": 2,
+        "MAE": 9.5,
+        "residuo_medio": -9.5,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "982",
+        "n": 2,
+        "MAE": 18.0,
+        "residuo_medio": -18.0,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "985",
+        "n": 2,
+        "MAE": 22.25,
+        "residuo_medio": -22.25,
+        "grupo": "ruta"
+      },
+      {
+        "valor": "7",
+        "n": 56,
+        "MAE": 25.4851190476,
+        "residuo_medio": -24.7708333333,
+        "grupo": "hora"
+      },
+      {
+        "valor": "11",
+        "n": 37,
+        "MAE": 8.16891891892,
+        "residuo_medio": 0.722972972973,
+        "grupo": "hora"
+      },
+      {
+        "valor": "17",
+        "n": 54,
+        "MAE": 19.6543209877,
+        "residuo_medio": -7.88888888889,
+        "grupo": "hora"
+      },
+      {
+        "valor": "21",
+        "n": 35,
+        "MAE": 9.35238095238,
+        "residuo_medio": -5.52380952381,
+        "grupo": "hora"
+      },
+      {
+        "valor": "Fin de semana",
+        "n": 72,
+        "MAE": 8.74421296296,
+        "residuo_medio": -2.31365740741,
+        "grupo": "tipo_dia"
+      },
+      {
+        "valor": "Laboral",
+        "n": 110,
+        "MAE": 22.6227272727,
+        "residuo_medio": -16.4833333333,
+        "grupo": "tipo_dia"
+      },
+      {
+        "valor": "Alta",
+        "n": 36,
+        "MAE": 47.8171296296,
+        "residuo_medio": -34.4143518519,
+        "grupo": "nivel"
+      },
+      {
+        "valor": "Baja",
+        "n": 58,
+        "MAE": 4.72126436782,
+        "residuo_medio": -3.72701149425,
+        "grupo": "nivel"
+      },
+      {
+        "valor": "Media",
+        "n": 88,
+        "MAE": 12.759469697,
+        "residuo_medio": -5.96212121212,
+        "grupo": "nivel"
+      },
+      {
+        "valor": "False",
+        "n": 54,
+        "MAE": 19.6543209877,
+        "residuo_medio": -7.88888888889,
+        "grupo": "dia_conocido"
+      },
+      {
+        "valor": "True",
+        "n": 128,
+        "MAE": 16.068359375,
+        "residuo_medio": -12.138671875,
+        "grupo": "dia_conocido"
+      }
+    ]
+  },
+  "clustering": {
+    "configuraciones": [
+      {
+        "metodo": "ward",
+        "k": 2,
+        "silhouette": 0.214245542854,
+        "davies_bouldin": 1.68212542726,
+        "calinski_harabasz": 10.0002498918,
+        "unitarios": 0,
+        "tamano_minimo": 12,
+        "tamanos": "27|12",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "ward",
+        "k": 3,
+        "silhouette": 0.184936026803,
+        "davies_bouldin": 1.53164786418,
+        "calinski_harabasz": 9.42054757664,
+        "unitarios": 0,
+        "tamano_minimo": 12,
+        "tamanos": "15|12|12",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "ward",
+        "k": 4,
+        "silhouette": 0.238022988414,
+        "davies_bouldin": 1.23770173961,
+        "calinski_harabasz": 10.414640842,
+        "unitarios": 0,
+        "tamano_minimo": 5,
+        "tamanos": "15|12|7|5",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "ward",
+        "k": 5,
+        "silhouette": 0.275499248355,
+        "davies_bouldin": 1.07619849034,
+        "calinski_harabasz": 12.2923755564,
+        "unitarios": 0,
+        "tamano_minimo": 4,
+        "tamanos": "15|8|7|5|4",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "ward",
+        "k": 6,
+        "silhouette": 0.265052586467,
+        "davies_bouldin": 0.962661243609,
+        "calinski_harabasz": 11.9912141822,
+        "unitarios": 1,
+        "tamano_minimo": 1,
+        "tamanos": "15|7|7|5|4|1",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "ward",
+        "k": 7,
+        "silhouette": 0.294295399683,
+        "davies_bouldin": 0.889238714392,
+        "calinski_harabasz": 12.1567087988,
+        "unitarios": 1,
+        "tamano_minimo": 1,
+        "tamanos": "15|7|5|4|4|3|1",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "ward",
+        "k": 8,
+        "silhouette": 0.30605287736,
+        "davies_bouldin": 0.780681851217,
+        "calinski_harabasz": 12.9203111651,
+        "unitarios": 2,
+        "tamano_minimo": 1,
+        "tamanos": "15|7|5|4|3|3|1|1",
+        "cofenetica": 0.54369748801,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 2,
+        "silhouette": 0.214245542854,
+        "davies_bouldin": 1.68212542726,
+        "calinski_harabasz": 10.0002498918,
+        "unitarios": 0,
+        "tamano_minimo": 12,
+        "tamanos": "27|12",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 3,
+        "silhouette": 0.214199929982,
+        "davies_bouldin": 1.2560075423,
+        "calinski_harabasz": 9.02681043993,
+        "unitarios": 0,
+        "tamano_minimo": 6,
+        "tamanos": "27|6|6",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 4,
+        "silhouette": 0.18443157251,
+        "davies_bouldin": 1.42757404539,
+        "calinski_harabasz": 9.38952339638,
+        "unitarios": 0,
+        "tamano_minimo": 6,
+        "tamanos": "15|12|6|6",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 5,
+        "silhouette": 0.260182080298,
+        "davies_bouldin": 1.10168063265,
+        "calinski_harabasz": 12.1339993547,
+        "unitarios": 0,
+        "tamano_minimo": 5,
+        "tamanos": "12|10|6|6|5",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 6,
+        "silhouette": 0.246412832747,
+        "davies_bouldin": 0.946004487608,
+        "calinski_harabasz": 11.5625984161,
+        "unitarios": 1,
+        "tamano_minimo": 1,
+        "tamanos": "12|10|6|5|5|1",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 7,
+        "silhouette": 0.255919134645,
+        "davies_bouldin": 0.856737826212,
+        "calinski_harabasz": 11.9105274614,
+        "unitarios": 2,
+        "tamano_minimo": 1,
+        "tamanos": "12|10|5|5|5|1|1",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "complete",
+        "k": 8,
+        "silhouette": 0.262771469791,
+        "davies_bouldin": 0.779591194107,
+        "calinski_harabasz": 12.2343339346,
+        "unitarios": 3,
+        "tamano_minimo": 1,
+        "tamanos": "12|9|5|5|5|1|1|1",
+        "cofenetica": 0.510407829101,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 2,
+        "silhouette": 0.390105878743,
+        "davies_bouldin": 0.436607008285,
+        "calinski_harabasz": 4.23371669317,
+        "unitarios": 1,
+        "tamano_minimo": 1,
+        "tamanos": "38|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 3,
+        "silhouette": 0.326133832095,
+        "davies_bouldin": 0.423773827227,
+        "calinski_harabasz": 4.603874087,
+        "unitarios": 2,
+        "tamano_minimo": 1,
+        "tamanos": "37|1|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 4,
+        "silhouette": 0.227990462783,
+        "davies_bouldin": 0.463954501661,
+        "calinski_harabasz": 4.30941913806,
+        "unitarios": 3,
+        "tamano_minimo": 1,
+        "tamanos": "36|1|1|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 5,
+        "silhouette": 0.13582472212,
+        "davies_bouldin": 0.487484589458,
+        "calinski_harabasz": 4.06498883149,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "35|1|1|1|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 6,
+        "silhouette": 0.157595251551,
+        "davies_bouldin": 0.610577101948,
+        "calinski_harabasz": 5.14122840864,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "32|3|1|1|1|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 7,
+        "silhouette": 0.203895346417,
+        "davies_bouldin": 0.640266500727,
+        "calinski_harabasz": 7.42588743911,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "27|5|3|1|1|1|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "average",
+        "k": 8,
+        "silhouette": 0.248809136986,
+        "davies_bouldin": 0.706009670587,
+        "calinski_harabasz": 9.78414690397,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "21|6|5|3|1|1|1|1",
+        "cofenetica": 0.813152270146,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 2,
+        "silhouette": 0.38414311999,
+        "davies_bouldin": 0.438552016492,
+        "calinski_harabasz": 4.17558654128,
+        "unitarios": 1,
+        "tamano_minimo": 1,
+        "tamanos": "38|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 3,
+        "silhouette": 0.326133832095,
+        "davies_bouldin": 0.423773827227,
+        "calinski_harabasz": 4.603874087,
+        "unitarios": 2,
+        "tamano_minimo": 1,
+        "tamanos": "37|1|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 4,
+        "silhouette": 0.227990462783,
+        "davies_bouldin": 0.463954501661,
+        "calinski_harabasz": 4.30941913806,
+        "unitarios": 3,
+        "tamano_minimo": 1,
+        "tamanos": "36|1|1|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 5,
+        "silhouette": 0.13582472212,
+        "davies_bouldin": 0.487484589458,
+        "calinski_harabasz": 4.06498883149,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "35|1|1|1|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 6,
+        "silhouette": 0.157595251551,
+        "davies_bouldin": 0.610577101948,
+        "calinski_harabasz": 5.14122840864,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "32|3|1|1|1|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 7,
+        "silhouette": 0.10578223256,
+        "davies_bouldin": 0.693995494432,
+        "calinski_harabasz": 5.23506157843,
+        "unitarios": 4,
+        "tamano_minimo": 1,
+        "tamanos": "29|3|3|1|1|1|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      },
+      {
+        "metodo": "single",
+        "k": 8,
+        "silhouette": 0.079334264082,
+        "davies_bouldin": 0.659301327951,
+        "calinski_harabasz": 4.54646661741,
+        "unitarios": 5,
+        "tamano_minimo": 1,
+        "tamanos": "29|3|2|1|1|1|1|1",
+        "cofenetica": 0.74770847102,
+        "ari_sklearn": 1
+      }
+    ],
+    "seleccion": {
+      "metodo": "average",
+      "k": 2,
+      "silhouette": 0.39010587874250047,
+      "davies_bouldin": 0.43660700828462445,
+      "calinski_harabasz": 4.23371669317269,
+      "unitarios": 1,
+      "tamano_minimo": 1,
+      "tamanos": "38|1",
+      "cofenetica": 0.8131522701459495,
+      "ari_sklearn": 1.0
+    },
+    "grupos": [
+      {
+        "grupo": 1,
+        "nombre": "38 rutas · pico a las 17:00",
+        "rutas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          18,
+          19,
+          20,
+          30,
+          201,
+          217,
+          233,
+          237,
+          243,
+          271,
+          300,
+          310,
+          311,
+          315,
+          318,
+          322,
+          323,
+          324,
+          325,
+          333,
+          335,
+          337,
+          339,
+          345,
+          350,
+          383,
+          392,
+          550,
+          801,
+          803
+        ]
+      },
+      {
+        "grupo": 2,
+        "nombre": "Ruta 17 · pico a las 11:00",
+        "rutas": [
+          17
+        ]
+      }
+    ],
+    "estabilidad": [
+      {
+        "familia": "enlace",
+        "variante": "ward",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 0.06317267197
+      },
+      {
+        "familia": "enlace",
+        "variante": "complete",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 0.06317267197
+      },
+      {
+        "familia": "enlace",
+        "variante": "single",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "cantidad",
+        "variante": "3",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 3,
+        "ARI": 0.648648648649
+      },
+      {
+        "familia": "características",
+        "variante": "solo nivel",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.038516405136
+      },
+      {
+        "familia": "características",
+        "variante": "solo patrón horario",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "características",
+        "variante": "sin índice de las 21",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 0.63605108055
+      },
+      {
+        "familia": "características",
+        "variante": "con tipo de día",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "características",
+        "variante": "mediana en lugar de media",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "características",
+        "variante": "con variabilidad relativa",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "características",
+        "variante": "con carga",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-07-02",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-07-11",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-07-26",
+        "rutas_comunes": 36,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.028571428571
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-07-31",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-08-03",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-08-17",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-08-21",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-08-22",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-09-05",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-09-14",
+        "rutas_comunes": 37,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-09-16",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-09-26",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-10-02",
+        "rutas_comunes": 38,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.027027027027
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-10-09",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-10-14",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-10-15",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-11-08",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-11-18",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-11-21",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-11-28",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-12-05",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-12-19",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-12-22",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": -0.026315789474
+      },
+      {
+        "familia": "sin una fecha",
+        "variante": "2021-12-28",
+        "rutas_comunes": 39,
+        "grupos_referencia": 2,
+        "grupos_variante": 2,
+        "ARI": 1.0
+      }
+    ],
+    "particiones_identicas_sin_fecha": 8,
+    "fechas_omitidas": 24,
+    "pca_varianza_pct": [
+      32.28471452165151,
+      27.62407906459542
+    ]
+  },
+  "bandit": {
+    "metricas": [
+      {
+        "estrategia": "aleatoria",
+        "recompensa_acumulada": -182.7275,
+        "demanda": 1061,
+        "atendida": 802.70625,
+        "adicional": 33.45625,
+        "sin_atender": 258.29375,
+        "ociosa": 131.54375,
+        "costo": 44.0,
+        "vehiculos": 5.5,
+        "regret_fijo": 68.8525,
+        "regret_dinamico": 124.8525,
+        "recompensa_media": -45.681875,
+        "cobertura_pct": 75.6556314797,
+        "recompensa_sd_semillas": 8.29365887587,
+        "escenarios_por_semilla": 4,
+        "fechas_evaluadas": 4
+      },
+      {
+        "estrategia": "epsilon",
+        "recompensa_acumulada": -118.46,
+        "demanda": 1061,
+        "atendida": 880.7625,
+        "adicional": 111.5125,
+        "sin_atender": 180.2375,
+        "ociosa": 116.4875,
+        "costo": 60.8,
+        "vehiculos": 7.6,
+        "regret_fijo": 4.585,
+        "regret_dinamico": 60.585,
+        "recompensa_media": -29.615,
+        "cobertura_pct": 83.0124882187,
+        "recompensa_sd_semillas": 3.4677297575,
+        "escenarios_por_semilla": 4,
+        "fechas_evaluadas": 4
+      },
+      {
+        "estrategia": "fija_historica",
+        "recompensa_acumulada": -113.875,
+        "demanda": 1061,
+        "atendida": 889.25,
+        "adicional": 120.0,
+        "sin_atender": 171.75,
+        "ociosa": 120.0,
+        "costo": 64.0,
+        "vehiculos": 8.0,
+        "regret_fijo": 0.0,
+        "regret_dinamico": 56.0,
+        "recompensa_media": -28.46875,
+        "cobertura_pct": 83.8124410933,
+        "recompensa_sd_semillas": 0.0,
+        "escenarios_por_semilla": 4,
+        "fechas_evaluadas": 4
+      },
+      {
+        "estrategia": "oraculo",
+        "recompensa_acumulada": -57.875,
+        "demanda": 1061,
+        "atendida": 889.25,
+        "adicional": 120.0,
+        "sin_atender": 171.75,
+        "ociosa": 0.0,
+        "costo": 32.0,
+        "vehiculos": 4.0,
+        "regret_fijo": -56.0,
+        "regret_dinamico": 0.0,
+        "recompensa_media": -14.46875,
+        "cobertura_pct": 83.8124410933,
+        "recompensa_sd_semillas": 0.0,
+        "escenarios_por_semilla": 4,
+        "fechas_evaluadas": 4
+      },
+      {
+        "estrategia": "ucb",
+        "recompensa_acumulada": -113.875,
+        "demanda": 1061,
+        "atendida": 889.25,
+        "adicional": 120.0,
+        "sin_atender": 171.75,
+        "ociosa": 120.0,
+        "costo": 64.0,
+        "vehiculos": 8.0,
+        "regret_fijo": 0.0,
+        "regret_dinamico": 56.0,
+        "recompensa_media": -28.46875,
+        "cobertura_pct": 83.8124410933,
+        "recompensa_sd_semillas": 0.0,
+        "escenarios_por_semilla": 4,
+        "fechas_evaluadas": 4
+      }
+    ],
+    "politica": {
+      "rutas": [
+        217,
+        310,
+        300
+      ],
+      "acciones": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "entorno": {
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2
+      },
+      "hiperparametros": {
+        "epsilon": 0.1,
+        "ucb": 30.0
+      },
+      "fija_historica": 2
+    },
+    "fechas_evaluacion": [
+      "2021-12-05",
+      "2021-12-19",
+      "2021-12-22",
+      "2021-12-28"
+    ],
+    "entrenamiento": [
+      {
+        "estrategia": "epsilon",
+        "recompensa_acumulada": -7867.203749999999,
+        "recompensa_promedio": -32.780015625,
+        "regret_fijo": 1473.4325,
+        "regret_dinamico": 3350.8325
+      },
+      {
+        "estrategia": "ucb",
+        "recompensa_acumulada": -7863.21375,
+        "recompensa_promedio": -32.763390625,
+        "regret_fijo": 1469.442500000001,
+        "regret_dinamico": 3346.8425
+      }
+    ],
+    "sensibilidad": [
+      {
+        "variante": "principal",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -26.45625,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "principal",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -28.135,
+        "adicional_medio": 39.996875,
+        "sin_atender_medio": 59.065625,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "principal",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -26.45625,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "flota_1",
+        "estrategia": "fija_historica",
+        "flota": 1,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -37.45375,
+        "adicional_medio": 21.73125,
+        "sin_atender_medio": 77.33125,
+        "asignacion_historica": "0|0|1"
+      },
+      {
+        "variante": "flota_1",
+        "estrategia": "epsilon",
+        "flota": 1,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -37.45375,
+        "adicional_medio": 21.73125,
+        "sin_atender_medio": 77.33125,
+        "asignacion_historica": "0|0|1"
+      },
+      {
+        "variante": "flota_1",
+        "estrategia": "ucb",
+        "flota": 1,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -37.45375,
+        "adicional_medio": 21.73125,
+        "sin_atender_medio": 77.33125,
+        "asignacion_historica": "0|0|1"
+      },
+      {
+        "variante": "flota_3",
+        "estrategia": "fija_historica",
+        "flota": 3,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -23.32625,
+        "adicional_medio": 56.8375,
+        "sin_atender_medio": 42.225,
+        "asignacion_historica": "0|0|3"
+      },
+      {
+        "variante": "flota_3",
+        "estrategia": "epsilon",
+        "flota": 3,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -24.775125,
+        "adicional_medio": 54.4634375,
+        "sin_atender_medio": 44.5990625,
+        "asignacion_historica": "0|0|3"
+      },
+      {
+        "variante": "flota_3",
+        "estrategia": "ucb",
+        "flota": 3,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -24.254375,
+        "adicional_medio": 56.0640625,
+        "sin_atender_medio": 42.9984375,
+        "asignacion_historica": "0|0|3"
+      },
+      {
+        "variante": "capacidad_20",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 20,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -39.05375,
+        "adicional_medio": 28.73125,
+        "sin_atender_medio": 70.33125,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "capacidad_20",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 20,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -41.217125,
+        "adicional_medio": 24.4284375,
+        "sin_atender_medio": 74.6340625,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "capacidad_20",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 20,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -39.8075,
+        "adicional_medio": 27.103125,
+        "sin_atender_medio": 71.959375,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "capacidad_45",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 45,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -15.32625,
+        "adicional_medio": 56.8375,
+        "sin_atender_medio": 42.225,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "capacidad_45",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 45,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -17.205375,
+        "adicional_medio": 53.1465625,
+        "sin_atender_medio": 45.9159375,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "capacidad_45",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 45,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -15.32625,
+        "adicional_medio": 56.8375,
+        "sin_atender_medio": 42.225,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "costo_4",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 4,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -18.45625,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "costo_4",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 4,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -20.048125,
+        "adicional_medio": 41.2359375,
+        "sin_atender_medio": 57.8265625,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "costo_4",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 4,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -18.45625,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "costo_16",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 16,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -42.45625,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "costo_16",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 16,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -43.967125,
+        "adicional_medio": 33.0534375,
+        "sin_atender_medio": 66.0090625,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "costo_16",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 16,
+        "beneficio": 0.5,
+        "penal_faltante": 0.5,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -43.205625,
+        "adicional_medio": 37.3546875,
+        "sin_atender_medio": 61.7078125,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "penal_faltante_025",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.25,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -12.33125,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "penal_faltante_025",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.25,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -13.199703125,
+        "adicional_medio": 39.4378125,
+        "sin_atender_medio": 59.6246875,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "penal_faltante_025",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 0.25,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -12.33125,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "penal_faltante_1",
+        "estrategia": "fija_historica",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 1.0,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -54.70625,
+        "adicional_medio": 42.5625,
+        "sin_atender_medio": 56.5,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "penal_faltante_1",
+        "estrategia": "epsilon",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 1.0,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -58.60190625,
+        "adicional_medio": 40.2709375,
+        "sin_atender_medio": 58.7915625,
+        "asignacion_historica": "0|0|2"
+      },
+      {
+        "variante": "penal_faltante_1",
+        "estrategia": "ucb",
+        "flota": 2,
+        "capacidad": 30,
+        "costo": 8,
+        "beneficio": 0.5,
+        "penal_faltante": 1.0,
+        "penal_ociosa": 0.2,
+        "recompensa_media": -57.98725,
+        "adicional_medio": 40.6325,
+        "sin_atender_medio": 58.43,
+        "asignacion_historica": "0|0|2"
+      }
+    ]
+  }
+}
