@@ -1,0 +1,3 @@
+# Los hashes de los datos y artefactos dependen de sus bytes originales.
+data/** -text
+outputs/** -text
